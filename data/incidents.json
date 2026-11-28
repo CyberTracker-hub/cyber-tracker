@@ -1,6 +1,24 @@
 {
- "lastRun": 1795894732995,
+ "lastRun": 1795897951779,
  "incidents": [
+  {
+   "id": "2026-11-28-decor-rest-furniture",
+   "title": "Qilin lists Decor-rest Furniture",
+   "target": "Decor-rest Furniture",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Canada",
+   "place": "",
+   "lat": 56.1,
+   "lon": -106.3,
+   "ts": 1795882057650,
+   "summary": "Listed by Qilin on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/RGVjb3ItcmVzdCBGdXJuaXR1cmVAcWlsaW4=",
+   "added": 1795897951779,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-28-dirjen-imigrasi-hendarsam-marantoko-memb",
    "title": "HYFLOCK lists Dirjen Imigrasi Hendarsam Marantoko membantah",
