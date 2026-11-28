@@ -1,6 +1,24 @@
 {
- "lastRun": 1795882297421,
+ "lastRun": 1795885744060,
  "incidents": [
+  {
+   "id": "2026-11-28-gaia-group-srl",
+   "title": "Payload lists GAIA Group Srl",
+   "target": "GAIA Group Srl",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Italy",
+   "place": "",
+   "lat": 42.8,
+   "lon": 12.6,
+   "ts": 1795868860008,
+   "summary": "Listed by Payload on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/R0FJQSBHcm91cCBTcmxAcGF5bG9hZA==",
+   "added": 1795885744060,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-28-marietta-dermatology-associates-pa",
    "title": "Pear lists Marietta Dermatology Associates, PA",
