@@ -1,6 +1,24 @@
 {
- "lastRun": 1795888818031,
+ "lastRun": 1795894732995,
  "incidents": [
+  {
+   "id": "2026-11-28-dirjen-imigrasi-hendarsam-marantoko-memb",
+   "title": "HYFLOCK lists Dirjen Imigrasi Hendarsam Marantoko membantah",
+   "target": "Dirjen Imigrasi Hendarsam Marantoko membantah",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Indonesia",
+   "place": "",
+   "lat": -2.5,
+   "lon": 118.0,
+   "ts": 1795877530923,
+   "summary": "Listed by HYFLOCK on its leak site (sector: Government & Defense). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/RGlyamVuIEltaWdyYXNpIEhlbmRhcnNhbSBNYXJhbnRva28gbWVtYmFudGFoQEhZRkxPQ0s=",
+   "added": 1795894732995,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-28-servicios-integrales-de-salud-sisalud",
    "title": "Rhysida lists Servicios Integrales de Salud SiSalud",
