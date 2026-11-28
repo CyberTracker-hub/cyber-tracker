@@ -1,6 +1,24 @@
 {
- "lastRun": 1795885744060,
+ "lastRun": 1795888818031,
  "incidents": [
+  {
+   "id": "2026-11-28-servicios-integrales-de-salud-sisalud",
+   "title": "Rhysida lists Servicios Integrales de Salud SiSalud",
+   "target": "Servicios Integrales de Salud SiSalud",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Mexico",
+   "place": "",
+   "lat": 23.6,
+   "lon": -102.5,
+   "ts": 1795873497027,
+   "summary": "Listed by Rhysida on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/U2VydmljaW9zIEludGVncmFsZXMgZGUgU2FsdWQgU2lTYWx1ZEByaHlzaWRh",
+   "added": 1795888818031,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-28-gaia-group-srl",
    "title": "Payload lists GAIA Group Srl",
