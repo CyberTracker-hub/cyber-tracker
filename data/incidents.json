@@ -1,6 +1,24 @@
 {
- "lastRun": 1795897951779,
+ "lastRun": 1795900989014,
  "incidents": [
+  {
+   "id": "2026-11-28-netprevencion-app",
+   "title": "Puppeteer lists netprevencion.app",
+   "target": "netprevencion.app",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Argentina",
+   "place": "",
+   "lat": -38.4,
+   "lon": -63.6,
+   "ts": 1795884895084,
+   "summary": "Listed by Puppeteer on its leak site (sector: Technology). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/bmV0cHJldmVuY2lvbi5hcHBAUHVwcGV0ZWVy",
+   "added": 1795900989014,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-28-decor-rest-furniture",
    "title": "Qilin lists Decor-rest Furniture",
