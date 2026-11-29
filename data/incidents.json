@@ -1,6 +1,24 @@
 {
- "lastRun": 1795983855806,
+ "lastRun": 1795987494905,
  "incidents": [
+  {
+   "id": "2026-11-29-illinois-telephone",
+   "title": "Qilin lists Illinois Telephone",
+   "target": "Illinois Telephone",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1795971179645,
+   "summary": "Listed by Qilin on its leak site (sector: Energy & Utilities). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/SWxsaW5vaXMgVGVsZXBob25lQHFpbGlu",
+   "added": 1795987494905,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-29-cfm-com-mx",
    "title": "Eclipse lists cfm.com.mx",
