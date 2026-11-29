@@ -1,6 +1,24 @@
 {
- "lastRun": 1795962618734,
+ "lastRun": 1795968380265,
  "incidents": [
+  {
+   "id": "2026-11-29-new-balance-japan-suffers-breach-00939",
+   "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+   "target": "",
+   "type": "supply",
+   "status": "confirmed",
+   "country": "Japan",
+   "place": "",
+   "lat": 36.2,
+   "lon": 138.3,
+   "ts": 1795965402000,
+   "summary": "Reported by BleepingComputer. Open the report for details.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+   "added": 1795968380265,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-29-gmg-group",
    "title": "Rhysida lists GMG Group",
