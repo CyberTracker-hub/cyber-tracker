@@ -1,6 +1,24 @@
 {
- "lastRun": 1795980697870,
+ "lastRun": 1795983855806,
  "incidents": [
+  {
+   "id": "2026-11-29-cfm-com-mx",
+   "title": "Eclipse lists cfm.com.mx",
+   "target": "cfm.com.mx",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Mexico",
+   "place": "",
+   "lat": 23.6,
+   "lon": -102.5,
+   "ts": 1795969294819,
+   "summary": "Listed by Eclipse on its leak site (sector: Energy & Utilities). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Y2ZtLmNvbS5teEBFY2xpcHNl",
+   "added": 1795983855806,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-29-new-balance-japan-suffers-breach-00939",
    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
