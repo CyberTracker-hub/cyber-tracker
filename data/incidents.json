@@ -1,6 +1,24 @@
 {
- "lastRun": 1795991017688,
+ "lastRun": 1795994487050,
  "incidents": [
+  {
+   "id": "2026-11-29-digital-software-solutions",
+   "title": "Qilin lists Digital Software & Solutions",
+   "target": "Digital Software & Solutions",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Spain",
+   "place": "",
+   "lat": 40.4,
+   "lon": -3.7,
+   "ts": 1795980063285,
+   "summary": "Listed by Qilin on its leak site (sector: Technology). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/RGlnaXRhbCBTb2Z0d2FyZSAmIFNvbHV0aW9uc0BxaWxpbg==",
+   "added": 1795994487050,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-29-illinois-telephone",
    "title": "Qilin lists Illinois Telephone",
