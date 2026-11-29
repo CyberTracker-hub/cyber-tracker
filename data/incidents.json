@@ -1,5 +1,5 @@
 {
- "lastRun": 1795974405403,
+ "lastRun": 1795976903243,
  "incidents": [
   {
    "id": "2026-11-29-new-balance-japan-suffers-breach-00939",
@@ -16,6 +16,24 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
    "added": 1795968380265,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-11-29-ghana-civil-aviation-authority",
+   "title": "Eclipse lists Ghana Civil Aviation Authority",
+   "target": "Ghana Civil Aviation Authority",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Ghana",
+   "place": "",
+   "lat": 7.9,
+   "lon": -1.0,
+   "ts": 1795960311704,
+   "summary": "Listed by Eclipse on its leak site (sector: Government & Defense). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/R2hhbmEgQ2l2aWwgQXZpYXRpb24gQXV0aG9yaXR5QEVjbGlwc2U=",
+   "added": 1795976903243,
    "auto": true,
    "timeKnown": true
   },
