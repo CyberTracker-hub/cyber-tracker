@@ -1,6 +1,24 @@
 {
- "lastRun": 1796060113967,
+ "lastRun": 1796063622472,
  "incidents": [
+  {
+   "id": "2026-11-30-terme-di-tabiano",
+   "title": "Akira lists Terme di Tabiano",
+   "target": "Terme di Tabiano",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Italy",
+   "place": "",
+   "lat": 42.8,
+   "lon": 12.6,
+   "ts": 1796047026450,
+   "summary": "Listed by Akira on its leak site (sector: Hospitality). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/VGVybWUgZGkgVGFiaWFub0Bha2lyYQ==",
+   "added": 1796063622472,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-30-japan-s-jera-power-company-says-4de02",
    "title": "Japan’s JERA power company says it was hacked",
@@ -432,6 +450,23 @@
    "added": 1796014622753,
    "auto": true,
    "timeKnown": true
+  },
+  {
+   "id": "2026-11-30-bank-of-ghana",
+   "title": "BoG uncovers 'sophisticated' cyber-attack behind banking disruptions",
+   "target": "Bank of Ghana",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Ghana",
+   "place": "",
+   "lat": 7.9,
+   "lon": -1.0,
+   "ts": 1795996800000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "ghanaweb.com",
+   "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/BoG-uncovers-sophisticated-cyber-attack-behind-banking-disruptions-2063638",
+   "added": 1796063622472,
+   "auto": true
   },
   {
    "id": "2026-11-29-www-laalaalkuwait-com",
