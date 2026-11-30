@@ -1,6 +1,42 @@
 {
- "lastRun": 1795994487050,
+ "lastRun": 1795997316897,
  "incidents": [
+  {
+   "id": "2026-11-29-www-laalaalkuwait-com",
+   "title": "Eclipse lists www.laalaalkuwait.com",
+   "target": "www.laalaalkuwait.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Kuwait",
+   "place": "",
+   "lat": 29.3,
+   "lon": 47.5,
+   "ts": 1795981892812,
+   "summary": "Listed by Eclipse on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/d3d3LmxhYWxhYWxrdXdhaXQuY29tQEVjbGlwc2U=",
+   "added": 1795997316897,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-11-29-high-rise-financial-llc",
+   "title": "Qilin lists High Rise Financial LLC",
+   "target": "High Rise Financial LLC",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1795980102937,
+   "summary": "Listed by Qilin on its leak site (sector: Financial Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/SGlnaCBSaXNlIEZpbmFuY2lhbCBMTENAcWlsaW4=",
+   "added": 1795997316897,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-29-digital-software-solutions",
    "title": "Qilin lists Digital Software & Solutions",
