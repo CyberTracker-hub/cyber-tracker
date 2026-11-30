@@ -1,5 +1,5 @@
 {
- "lastRun": 1796031071658,
+ "lastRun": 1796035791905,
  "incidents": [
   {
    "id": "2026-11-30-new-balance-japan-discloses-cybe-3d03f",
@@ -52,6 +52,24 @@
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/",
    "added": 1796031071658,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-11-30-servertize",
+   "title": "Nightspire lists Servertize",
+   "target": "Servertize",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Turkey",
+   "place": "",
+   "lat": 39.0,
+   "lon": 35.2,
+   "ts": 1796017491870,
+   "summary": "Listed by Nightspire on its leak site (sector: Technology). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/U2VydmVydGl6ZUBuaWdodHNwaXJl",
+   "added": 1796035791905,
    "auto": true,
    "timeKnown": true
   },
