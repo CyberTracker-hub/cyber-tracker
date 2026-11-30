@@ -1,6 +1,24 @@
 {
- "lastRun": 1796063622472,
+ "lastRun": 1796067756367,
  "incidents": [
+  {
+   "id": "2026-11-30-dmf-med-sa",
+   "title": "Black-Eris lists dmf.med.sa",
+   "target": "dmf.med.sa",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Saudi Arabia",
+   "place": "",
+   "lat": 23.9,
+   "lon": 45.1,
+   "ts": 1796052052927,
+   "summary": "Listed by Black-Eris on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/ZG1mLm1lZC5zYUBCbGFjay1Fcmlz",
+   "added": 1796067756367,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-30-terme-di-tabiano",
    "title": "Akira lists Terme di Tabiano",
@@ -466,6 +484,23 @@
    "source": "ghanaweb.com",
    "url": "https://www.ghanaweb.com/GhanaHomePage/NewsArchive/BoG-uncovers-sophisticated-cyber-attack-behind-banking-disruptions-2063638",
    "added": 1796063622472,
+   "auto": true
+  },
+  {
+   "id": "2026-11-30-retirement-systems-of-alabama-rsa",
+   "title": "RSA identifies ‘attempted cyberattack’ on its systems",
+   "target": "Retirement Systems of Alabama (RSA)",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1795996800000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "wsfa.com",
+   "url": "https://www.wsfa.com/2026/11/30/rsa-identifies-attempted-cyberattack-its-systems/",
+   "added": 1796067756367,
    "auto": true
   },
   {
