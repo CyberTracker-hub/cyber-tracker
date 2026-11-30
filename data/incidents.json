@@ -1,5 +1,5 @@
 {
- "lastRun": 1796047835791,
+ "lastRun": 1796052540137,
  "incidents": [
   {
    "id": "2026-11-30-japan-s-jera-power-company-says-4de02",
@@ -52,6 +52,24 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
    "added": 1796047835791,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-11-30-ico-asiapcific-ico-international-group",
+   "title": "Panzer lists ICO ASIAPCIFIC / ICO International Group",
+   "target": "ICO ASIAPCIFIC / ICO International Group",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Singapore",
+   "place": "",
+   "lat": 1.35,
+   "lon": 103.8,
+   "ts": 1796036439790,
+   "summary": "Listed by Panzer on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/SUNPIEFTSUFQQ0lGSUMgLyBJQ08gSW50ZXJuYXRpb25hbCBHcm91cEBQYW56ZXI=",
+   "added": 1796052540137,
    "auto": true,
    "timeKnown": true
   },
@@ -576,6 +594,23 @@
    "added": 1795962618734,
    "auto": true,
    "timeKnown": true
+  },
+  {
+   "id": "2026-11-29-waterbury-public-schools",
+   "title": "Waterbury Public Schools in Connecticut takes systems offline after cyber incident",
+   "target": "Waterbury Public Schools",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1795910400000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "dysruptionhub.com",
+   "url": "https://dysruptionhub.com/waterbury-schools-cyber-incident/",
+   "added": 1796052540137,
+   "auto": true
   },
   {
    "id": "2026-11-28-gibson-hill-p-c-law-firm-houston-texas",
