@@ -1,5 +1,5 @@
 {
- "lastRun": 1796035791905,
+ "lastRun": 1796039177611,
  "incidents": [
   {
    "id": "2026-11-30-new-balance-japan-discloses-cybe-3d03f",
@@ -595,6 +595,23 @@
    "auto": true
   },
   {
+   "id": "2026-11-28-ville-d-olching",
+   "title": "Kitas lahmgelegt, Daten gestohlen: großflächiger Hacker-Angriff auf Olching - Stadt warnt ihre Bürger",
+   "target": "Ville d'Olching",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Germany",
+   "place": "",
+   "lat": 51.1,
+   "lon": 10.4,
+   "ts": 1795824000000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "merkur.de",
+   "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/olching-ort29215/kitas-lahmgelegt-daten-gestohlen-grossflaechiger-hacker-angriff-auf-die-stadt-olching-internet-cyber-94611729.html",
+   "added": 1796039177611,
+   "auto": true
+  },
+  {
    "id": "2026-11-27-samlut-and-company-p-a",
    "title": "Incransom lists Samlut and Company, P.A.",
    "target": "Samlut and Company, P.A.",
@@ -1039,6 +1056,57 @@
    "added": 1795781829309,
    "auto": true,
    "timeKnown": true
+  },
+  {
+   "id": "2026-11-27-codau",
+   "title": "Ataque cibernético na operadora do ticket da Codau",
+   "target": "Codau",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Brazil",
+   "place": "",
+   "lat": -14.2,
+   "lon": -51.9,
+   "ts": 1795737600000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "jmonline.com.br",
+   "url": "https://jmonline.com.br/colunas/alternativa/ataque-cibernetico-na-operadora-do-ticket-da-codau-1.688863",
+   "added": 1796039177611,
+   "auto": true
+  },
+  {
+   "id": "2026-11-27-cook-county-court-portal",
+   "title": "Cook County Court Portal Down After Cyber Incident | Wisevoter",
+   "target": "Cook County Court Portal",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1795737600000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "wisevoter.com",
+   "url": "https://wisevoter.com/world/us/il/2026/11/27/cook-county-court-portal-down-cyber-incident",
+   "added": 1796039177611,
+   "auto": true
+  },
+  {
+   "id": "2026-11-27-secretar-a-de-finanzas-y-administraci-n",
+   "title": "Ataque cibernético proveniente de China afectó sistemas de la Secretaría de Finanzas de BCS - 624 NOTICIAS ::: Noticias de Los Cabos y Baja ",
+   "target": "Secretaría de Finanzas y Administración de Baja California Sur",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "China",
+   "place": "",
+   "lat": 35.9,
+   "lon": 104.2,
+   "ts": 1795737600000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "624noticias.com",
+   "url": "https://624noticias.com/ataque-cibernetico-proveniente-de-china-afecto-sistemas-de-la-secretaria-de-finanzas-de-bcs/",
+   "added": 1796039177611,
+   "auto": true
   },
   {
    "id": "2026-11-26-eversource",
