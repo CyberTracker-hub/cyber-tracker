@@ -1,5 +1,5 @@
 {
- "lastRun": 1796056430120,
+ "lastRun": 1796060113967,
  "incidents": [
   {
    "id": "2026-11-30-japan-s-jera-power-company-says-4de02",
@@ -16,6 +16,42 @@
    "source": "The Record",
    "url": "https://therecord.media/japan-jera-cyberattack-energy",
    "added": 1796047835791,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-11-30-grupodapsa-com",
+   "title": "Lockbit5 lists grupodapsa.com",
+   "target": "grupodapsa.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Spain",
+   "place": "",
+   "lat": 40.4,
+   "lon": -3.7,
+   "ts": 1796044594031,
+   "summary": "Listed by Lockbit5 on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Z3J1cG9kYXBzYS5jb21AbG9ja2JpdDU=",
+   "added": 1796060113967,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-11-30-directenergy-com",
+   "title": "Lockbit5 lists directenergy.com",
+   "target": "directenergy.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796044549546,
+   "summary": "Listed by Lockbit5 on its leak site (sector: Energy & Utilities). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/ZGlyZWN0ZW5lcmd5LmNvbUBsb2NrYml0NQ==",
+   "added": 1796060113967,
    "auto": true,
    "timeKnown": true
   },
