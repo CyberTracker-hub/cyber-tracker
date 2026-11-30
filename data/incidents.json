@@ -1,5 +1,5 @@
 {
- "lastRun": 1796070585652,
+ "lastRun": 1796074036006,
  "incidents": [
   {
    "id": "2026-11-30-german-drugstore-dm-discloses-ba-67300",
@@ -16,6 +16,24 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
    "added": 1796070585652,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-11-30-amerifreightsystems-com",
+   "title": "Apt73 lists amerifreightsystems.com",
+   "target": "amerifreightsystems.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796056333774,
+   "summary": "Listed by Apt73 on its leak site (sector: Transportation). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/YW1lcmlmcmVpZ2h0c3lzdGVtcy5jb21AYXB0NzM=",
+   "added": 1796074036006,
    "auto": true,
    "timeKnown": true
   },
@@ -573,6 +591,23 @@
    "source": "wsfa.com",
    "url": "https://www.wsfa.com/2026/11/30/rsa-identifies-attempted-cyberattack-its-systems/",
    "added": 1796067756367,
+   "auto": true
+  },
+  {
+   "id": "2026-11-30-kubii",
+   "title": "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi",
+   "target": "Kubii",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "France",
+   "place": "",
+   "lat": 46.6,
+   "lon": 2.3,
+   "ts": 1795996800000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "cyberattaque.org",
+   "url": "https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/",
+   "added": 1796074036006,
    "auto": true
   },
   {
