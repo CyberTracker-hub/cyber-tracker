@@ -1,6 +1,24 @@
 {
- "lastRun": 1796010566774,
+ "lastRun": 1796014622753,
  "incidents": [
+  {
+   "id": "2026-11-30-foxconn",
+   "title": "Whitearmor lists Foxconn",
+   "target": "Foxconn",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Taiwan",
+   "place": "",
+   "lat": 23.7,
+   "lon": 121.0,
+   "ts": 1795999168803,
+   "summary": "Listed by Whitearmor on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Rm94Y29ubkBXaGl0ZWFybW9y",
+   "added": 1796014622753,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-29-www-laalaalkuwait-com",
    "title": "Eclipse lists www.laalaalkuwait.com",
