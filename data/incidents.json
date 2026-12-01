@@ -1,6 +1,24 @@
 {
- "lastRun": 1796127208171,
+ "lastRun": 1796135444052,
  "incidents": [
+  {
+   "id": "2026-12-01-hackers-grab-dm-shoppers-persona-84253",
+   "title": "Hackers grab dm shoppers’ personal data through Bazaarvoice breach",
+   "target": "",
+   "type": "supply",
+   "status": "confirmed",
+   "country": "Germany",
+   "place": "",
+   "lat": 51.1,
+   "lon": 10.4,
+   "ts": 1796128271000,
+   "summary": "Reported by Help Net Security. Open the report for details.",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
+   "added": 1796135444052,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-01-japanese-power-generation-giant-22b13",
    "title": "Japanese Power Generation Giant JERA Reveals Breach",
@@ -16,6 +34,24 @@
    "source": "Infosecurity Magazine",
    "url": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
    "added": 1796127208171,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-01-nxtdigital-limited",
+   "title": "Osiris lists NXTDIGITAL Limited",
+   "target": "NXTDIGITAL Limited",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "India",
+   "place": "",
+   "lat": 20.6,
+   "lon": 79.0,
+   "ts": 1796120183685,
+   "summary": "Listed by Osiris on its leak site (sector: Technology). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/TlhURElHSVRBTCBMaW1pdGVkQG9zaXJpcw==",
+   "added": 1796135444052,
    "auto": true,
    "timeKnown": true
   },
