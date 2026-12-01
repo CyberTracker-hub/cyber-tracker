@@ -1,6 +1,42 @@
 {
- "lastRun": 1796093992895,
+ "lastRun": 1796101384710,
  "incidents": [
+  {
+   "id": "2026-12-01-familydaycare-com",
+   "title": "Incransom lists familydaycare.com",
+   "target": "familydaycare.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Canada",
+   "place": "",
+   "lat": 56.1,
+   "lon": -106.3,
+   "ts": 1796085867769,
+   "summary": "Listed by Incransom on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/ZmFtaWx5ZGF5Y2FyZS5jb21AaW5jcmFuc29t",
+   "added": 1796101384710,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-11-30-hirschler-fleischer",
+   "title": "SilentRansomGroup lists Hirschler Fleischer",
+   "target": "Hirschler Fleischer",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Germany",
+   "place": "",
+   "lat": 51.1,
+   "lon": 10.4,
+   "ts": 1796081455668,
+   "summary": "Listed by SilentRansomGroup on its leak site (sector: Professional Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/SGlyc2NobGVyIEZsZWlzY2hlckBTaWxlbnRSYW5zb21Hcm91cA==",
+   "added": 1796101384710,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-30-instrumetrics-engineering-ltd",
    "title": "Bravox lists Instrumetrics Engineering Ltd",
