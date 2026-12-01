@@ -1,6 +1,24 @@
 {
- "lastRun": 1796086225413,
+ "lastRun": 1796093992895,
  "incidents": [
+  {
+   "id": "2026-11-30-instrumetrics-engineering-ltd",
+   "title": "Bravox lists Instrumetrics Engineering Ltd",
+   "target": "Instrumetrics Engineering Ltd",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Israel",
+   "place": "",
+   "lat": 31.0,
+   "lon": 34.9,
+   "ts": 1796075187395,
+   "summary": "Listed by Bravox on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/SW5zdHJ1bWV0cmljcyBFbmdpbmVlcmluZyBMdGRAYnJhdm94",
+   "added": 1796093992895,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-11-30-german-drugstore-dm-discloses-ba-67300",
    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
