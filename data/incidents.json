@@ -1,6 +1,24 @@
 {
- "lastRun": 1796101384710,
+ "lastRun": 1796109571710,
  "incidents": [
+  {
+   "id": "2026-12-01-hackers-breach-canada-s-military-2319b",
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "target": "",
+   "type": "breach",
+   "status": "confirmed",
+   "country": "Canada",
+   "place": "",
+   "lat": 56.1,
+   "lon": -106.3,
+   "ts": 1796106408000,
+   "summary": "Reported by The Hacker News. Open the report for details.",
+   "source": "The Hacker News",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "added": 1796109571710,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-01-familydaycare-com",
    "title": "Incransom lists familydaycare.com",
