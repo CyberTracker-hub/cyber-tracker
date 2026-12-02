@@ -1,6 +1,24 @@
 {
- "lastRun": 1796204176398,
+ "lastRun": 1796212390210,
  "incidents": [
+  {
+   "id": "2026-12-02-scott-county-hospital-big-south-fork-med",
+   "title": "Dark Project lists Scott County Hospital & Big South Fork Medical Center",
+   "target": "Scott County Hospital & Big South Fork Medical Center",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796190671118,
+   "summary": "Listed by Dark Project on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/U2NvdHQgQ291bnR5IEhvc3BpdGFsICYgQmlnIFNvdXRoIEZvcmsgTWVkaWNhbCBDZW50ZXJARGFyayBQcm9qZWN0",
+   "added": 1796212390210,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-02-jobber-fortsatt-med-kartlegge-fi-39d6f",
    "title": "Jobber fortsatt med å kartlegge filene etter dataangrepet",
@@ -12470,22 +12488,6 @@
    "source": "The Record",
    "url": "https://therecord.media/university-of-texas-arlington-warns-data-breach",
    "ts": 1794567600000,
-   "added": 0
-  },
-  {
-   "id": "2026-11-12-aic-singapore",
-   "title": "Singapore's Agency for Integrated Care: staff data exposed",
-   "target": "Agency for Integrated Care",
-   "type": "breach",
-   "status": "confirmed",
-   "country": "Singapore",
-   "place": "Singapore",
-   "lat": 1.29,
-   "lon": 103.85,
-   "ts": 1794481200000,
-   "summary": "Unauthorised access to care-planning systems, detected 10 November. Data of up to 4,064 employees exposed.",
-   "source": "SharkStriker",
-   "url": "https://sharkstriker.com/blog/data-breaches-in-november-2026/",
    "added": 0
   }
  ]
