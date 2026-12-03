@@ -1,6 +1,24 @@
 {
- "lastRun": 1796257902084,
+ "lastRun": 1796267313409,
  "incidents": [
+  {
+   "id": "2026-12-02-r-m-appraisal-reports-slit",
+   "title": "Qilin lists R & M Appraisal Reports slit",
+   "target": "R & M Appraisal Reports slit",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796243737674,
+   "summary": "Listed by Qilin on its leak site (sector: Professional Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/UiAmIE0gQXBwcmFpc2FsIFJlcG9ydHMgc2xpdEBxaWxpbg==",
+   "added": 1796267313409,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-02-toschi-sidran-collins-doyle",
    "title": "Qilin lists Toschi Sidran Collins & Doyle",
@@ -12481,24 +12499,6 @@
    "summary": "Listed by ShadowByt3$ on its leak site (sector: Energy & Utilities). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q2hldnJvbiBDb3Jwb3JhdGlvbkBTaGFkb3dCeXQzJA==",
-   "added": 1794955292973,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-16-petstop",
-   "title": "ShadowByt3$ lists petstop",
-   "target": "petstop",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1794818129148,
-   "summary": "Listed by ShadowByt3$ on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/cGV0c3RvcEBTaGFkb3dCeXQzJA==",
    "added": 1794955292973,
    "auto": true,
    "timeKnown": true
