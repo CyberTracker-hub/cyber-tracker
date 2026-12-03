@@ -1,6 +1,24 @@
 {
- "lastRun": 1796250578542,
+ "lastRun": 1796257902084,
  "incidents": [
+  {
+   "id": "2026-12-02-toschi-sidran-collins-doyle",
+   "title": "Qilin lists Toschi Sidran Collins & Doyle",
+   "target": "Toschi Sidran Collins & Doyle",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796236344349,
+   "summary": "Listed by Qilin on its leak site (sector: Professional Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/VG9zY2hpIFNpZHJhbiBDb2xsaW5zICYgRG95bGVAcWlsaW4=",
+   "added": 1796257902084,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-02-hospital-albert-einstein",
    "title": "Whitearmor lists Hospital Albert Einstein",
@@ -12481,24 +12499,6 @@
    "summary": "Listed by ShadowByt3$ on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/cGV0c3RvcEBTaGFkb3dCeXQzJA==",
-   "added": 1794955292973,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-16-university-of-british-columbia",
-   "title": "ShadowByt3$ lists University of British Columbia",
-   "target": "University of British Columbia",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Canada",
-   "place": "",
-   "lat": 56.1,
-   "lon": -106.3,
-   "ts": 1794818109536,
-   "summary": "Listed by ShadowByt3$ on its leak site (sector: Education). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VW5pdmVyc2l0eSBvZiBCcml0aXNoIENvbHVtYmlhQFNoYWRvd0J5dDMk",
    "added": 1794955292973,
    "auto": true,
    "timeKnown": true
