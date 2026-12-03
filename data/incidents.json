@@ -1,6 +1,24 @@
 {
- "lastRun": 1796325936045,
+ "lastRun": 1796333439877,
  "incidents": [
+  {
+   "id": "2026-12-03-semper-solaris",
+   "title": "Incransom lists semper solaris",
+   "target": "semper solaris",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796316482931,
+   "summary": "Listed by Incransom on its leak site (sector: Energy & Utilities). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/c2VtcGVyIHNvbGFyaXNAaW5jcmFuc29t",
+   "added": 1796333439877,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-03-cyberattack-on-french-bank-bred-a0af4",
    "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
@@ -16,6 +34,24 @@
    "source": "The Record",
    "url": "https://therecord.media/france-cyberattack-bred-breach",
    "added": 1796319369061,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-03-di-gennaro",
+   "title": "Qilin lists Di Gennaro",
+   "target": "Di Gennaro",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Germany",
+   "place": "",
+   "lat": 51.1,
+   "lon": 10.4,
+   "ts": 1796312560474,
+   "summary": "Listed by Qilin on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/RGkgR2VubmFyb0BxaWxpbg==",
+   "added": 1796333439877,
    "auto": true,
    "timeKnown": true
   },
@@ -12480,40 +12516,6 @@
    "url": "https://www.ransomware.live/id/QS5JLk0gQ2FzaCAmIENhcnJ5QHFpbGlu",
    "added": 1794955292973,
    "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-16-indiabulls",
-   "title": "RansomHouse lists Indiabulls Housing Finance",
-   "target": "Indiabulls Housing Finance",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "India",
-   "place": "Gurugram",
-   "lat": 28.46,
-   "lon": 77.03,
-   "ts": 1794853140000,
-   "summary": "Leak-site listing by RansomHouse. Not confirmed by the company.",
-   "source": "RansomLook",
-   "url": "https://www.ransomlook.io/recent",
-   "added": 0,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-16-arrigoni",
-   "title": "Qilin lists Arrigoni SpA",
-   "target": "Arrigoni",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Italy",
-   "place": "Uggiate Trevano",
-   "lat": 45.82,
-   "lon": 8.96,
-   "ts": 1794853140000,
-   "summary": "Leak-site listing by Qilin. Not confirmed by the company.",
-   "source": "RansomLook",
-   "url": "https://www.ransomlook.io/recent",
-   "added": 0,
    "timeKnown": true
   }
  ]
