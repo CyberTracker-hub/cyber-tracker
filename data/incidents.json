@@ -1,6 +1,24 @@
 {
- "lastRun": 1796303093359,
+ "lastRun": 1796311957224,
  "incidents": [
+  {
+   "id": "2026-12-03-uk-moves-forward-on-ransomware-b-381ee",
+   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "target": "",
+   "type": "ransomware",
+   "status": "confirmed",
+   "country": "United Kingdom",
+   "place": "",
+   "lat": 54.0,
+   "lon": -2.0,
+   "ts": 1796304600000,
+   "summary": "Reported by The Record. Open the report for details.",
+   "source": "The Record",
+   "url": "https://therecord.media/ransomware-united-kingdom-ban",
+   "added": 1796311957224,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-03-uk-announces-ransomware-payment-0042b",
    "title": "UK announces ransomware payment ban for public sector orgs",
@@ -16,6 +34,24 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
    "added": 1796303093359,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-03-j-cast-inc",
+   "title": "Qilin lists J-CAST Inc",
+   "target": "J-CAST Inc",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Japan",
+   "place": "",
+   "lat": 36.2,
+   "lon": 138.3,
+   "ts": 1796292326180,
+   "summary": "Listed by Qilin on its leak site (sector: Technology). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Si1DQVNUIEluY0BxaWxpbg==",
+   "added": 1796311957224,
    "auto": true,
    "timeKnown": true
   },
@@ -12477,41 +12513,6 @@
    "added": 1794999799866,
    "auto": true,
    "timeKnown": true
-  },
-  {
-   "id": "2026-11-16-networth-management",
-   "title": "N0n lists Networth Management",
-   "target": "Networth Management",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Canada",
-   "place": "",
-   "lat": 56.1,
-   "lon": -106.3,
-   "ts": 1794831409165,
-   "summary": "Listed by N0n on its leak site (sector: Financial Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/TmV0d29ydGggTWFuYWdlbWVudEBOMG4=",
-   "added": 1794999799866,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-16-jpmorgan",
-   "title": "N0n group claims to hold JPMorgan Chase data",
-   "target": "JPMorgan Chase",
-   "type": "breach",
-   "status": "claimed",
-   "country": "United States",
-   "place": "New York",
-   "lat": 40.76,
-   "lon": -73.97,
-   "timeKnown": true,
-   "summary": "Listed on the group's leak site on 16 November. The claim concerns customer records from a card programme and the bank has not confirmed it.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/SlBNb3JnYW4gQ2hhc2UgJiBDby5ATjBu",
-   "ts": 1794830940000,
-   "added": 0
   }
  ]
 }
