@@ -1,6 +1,24 @@
 {
- "lastRun": 1796376950204,
+ "lastRun": 1796380557391,
  "incidents": [
+  {
+   "id": "2026-12-04-doordash-breached-by-attackers-u-2e80e",
+   "title": "DoorDash breached by attackers using AI, user data accessed",
+   "target": "",
+   "type": "breach",
+   "status": "confirmed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796376954000,
+   "summary": "Reported by Help Net Security. Open the report for details.",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/",
+   "added": 1796380557391,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-04-woolworths-discloses-data-breach-e4c28",
    "title": "Woolworths discloses data breach affecting 14 million Australians",
@@ -12519,24 +12537,6 @@
    "summary": "Listed by Thegentlemen on its leak site (sector: Technology). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/RElSRUNUViBMYXRpbiBBbWVyaWNhQHRoZWdlbnRsZW1lbg==",
-   "added": 1794955292973,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-17-christine-london-ltd",
-   "title": "Aoqin lists Christine London Ltd",
-   "target": "Christine London Ltd",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1794932432648,
-   "summary": "Listed by Aoqin on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q2hyaXN0aW5lIExvbmRvbiBMdGRAQW9xaW4=",
    "added": 1794955292973,
    "auto": true,
    "timeKnown": true
