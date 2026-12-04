@@ -1,6 +1,24 @@
 {
- "lastRun": 1796372180603,
+ "lastRun": 1796376950204,
  "incidents": [
+  {
+   "id": "2026-12-04-woolworths-discloses-data-breach-e4c28",
+   "title": "Woolworths discloses data breach affecting 14 million Australians",
+   "target": "",
+   "type": "breach",
+   "status": "confirmed",
+   "country": "Australia",
+   "place": "",
+   "lat": -25.3,
+   "lon": 133.8,
+   "ts": 1796373520000,
+   "summary": "Reported by BleepingComputer. Open the report for details.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "added": 1796376950204,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-04-fluegel-klement-com",
    "title": "M3Rx lists fluegel-klement.com",
@@ -12519,24 +12537,6 @@
    "summary": "Listed by Aoqin on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q2hyaXN0aW5lIExvbmRvbiBMdGRAQW9xaW4=",
-   "added": 1794955292973,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-17-van-der-spek-vianen-b-v",
-   "title": "Rhysida lists Van der Spek Vianen B.V.",
-   "target": "Van der Spek Vianen B.V.",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Netherlands",
-   "place": "",
-   "lat": 52.2,
-   "lon": 5.3,
-   "ts": 1794931784289,
-   "summary": "Listed by Rhysida on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VmFuIGRlciBTcGVrIFZpYW5lbiBCLlYuQHJoeXNpZGE=",
    "added": 1794955292973,
    "auto": true,
    "timeKnown": true
