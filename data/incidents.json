@@ -1,5 +1,5 @@
 {
- "lastRun": 1796405426782,
+ "lastRun": 1796408877299,
  "incidents": [
   {
    "id": "2026-12-04-texas-investigating-cyberattack-a16a2",
@@ -70,6 +70,24 @@
    "source": "The Record",
    "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
    "added": 1796396903548,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-04-inner-tite",
+   "title": "Qilin lists INNER-TITE",
+   "target": "INNER-TITE",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796393337501,
+   "summary": "Listed by Qilin on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/SU5ORVItVElURUBxaWxpbg==",
+   "added": 1796408877299,
    "auto": true,
    "timeKnown": true
   },
@@ -12512,24 +12530,6 @@
    "source": "RansomLook",
    "url": "https://www.ransomlook.io/recent",
    "added": 0,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-17-roedentallab-com",
-   "title": "BrainCipher lists roedentallab.com",
-   "target": "roedentallab.com",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Germany",
-   "place": "",
-   "lat": 51.1,
-   "lon": 10.4,
-   "ts": 1794939772722,
-   "summary": "Listed by BrainCipher on its leak site (sector: Healthcare). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/cm9lZGVudGFsbGFiLmNvbUBCcmFpbkNpcGhlcg==",
-   "added": 1794955292973,
-   "auto": true,
    "timeKnown": true
   }
  ]
