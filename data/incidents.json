@@ -1,6 +1,24 @@
 {
- "lastRun": 1796392721182,
+ "lastRun": 1796396903548,
  "incidents": [
+  {
+   "id": "2026-12-04-polish-public-health-institute-r-fe635",
+   "title": "Polish public health institute restricts IT access after cyber incident",
+   "target": "",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Poland",
+   "place": "",
+   "lat": 52.0,
+   "lon": 19.1,
+   "ts": 1796393580000,
+   "summary": "Reported by The Record. Open the report for details.",
+   "source": "The Record",
+   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+   "added": 1796396903548,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-04-doordash-breached-by-attackers-u-2e80e",
    "title": "DoorDash breached by attackers using AI, user data accessed",
@@ -12508,24 +12526,6 @@
    "summary": "Listed by Payload on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/V1dHbGFzQHBheWxvYWQ=",
-   "added": 1794955292973,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-17-rosenberger-legal",
-   "title": "Thegentlemen lists Rosenberger Legal",
-   "target": "Rosenberger Legal",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Germany",
-   "place": "",
-   "lat": 51.1,
-   "lon": 10.4,
-   "ts": 1794934593501,
-   "summary": "Listed by Thegentlemen on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Um9zZW5iZXJnZXIgTGVnYWxAdGhlZ2VudGxlbWVu",
    "added": 1794955292973,
    "auto": true,
    "timeKnown": true
