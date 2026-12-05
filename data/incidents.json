@@ -1,6 +1,24 @@
 {
- "lastRun": 1796454664563,
+ "lastRun": 1796459251817,
  "incidents": [
+  {
+   "id": "2026-12-05-graphic-packaging-international",
+   "title": "Takahashi lists Graphic Packaging International",
+   "target": "Graphic Packaging International",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796442207351,
+   "summary": "Listed by Takahashi on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk=",
+   "added": 1796459251817,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-05-certificate-retrieval-system-nexent-inno",
    "title": "Spirals lists Certificate Retrieval System | Nexent Innovations",
@@ -12518,24 +12536,6 @@
    "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjM2QE4wbg==",
-   "added": 1795055947007,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-18-company-235",
-   "title": "N0n lists Company #235",
-   "target": "Company #235",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795039836141,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjM1QE4wbg==",
    "added": 1795055947007,
    "auto": true,
    "timeKnown": true
