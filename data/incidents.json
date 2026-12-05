@@ -1,6 +1,24 @@
 {
- "lastRun": 1796503837497,
+ "lastRun": 1796506363029,
  "incidents": [
+  {
+   "id": "2026-12-05-unknown-united-states",
+   "title": "Vexy Ransomware lists UNKNOWN - United States",
+   "target": "UNKNOWN - United States",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796489780135,
+   "summary": "Listed by Vexy Ransomware on its leak site. Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/VU5LTk9XTiAtIFVuaXRlZCBTdGF0ZXNAVmV4eSBSYW5zb213YXJl",
+   "added": 1796506363029,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-05-hunza-group",
    "title": "Lamashtu lists Hunza Group",
@@ -12520,24 +12538,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q0VOVEVSRUQgQ08uLCBMVEQuQGluY3JhbnNvbQ==",
    "added": 1795070759255,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-alumil-com",
-   "title": "Krybit lists alumil.com",
-   "target": "alumil.com",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Greece",
-   "place": "",
-   "lat": 39.1,
-   "lon": 21.8,
-   "ts": 1795049425526,
-   "summary": "Listed by Krybit on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/YWx1bWlsLmNvbUBrcnliaXQ=",
-   "added": 1795067142960,
    "auto": true,
    "timeKnown": true
   }
