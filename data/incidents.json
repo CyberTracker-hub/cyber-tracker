@@ -1,6 +1,24 @@
 {
- "lastRun": 1796490648520,
+ "lastRun": 1796496758663,
  "incidents": [
+  {
+   "id": "2026-12-05-enteracloud",
+   "title": "Qilin lists Enteracloud",
+   "target": "Enteracloud",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796480276579,
+   "summary": "Listed by Qilin on its leak site (sector: Technology). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/RW50ZXJhY2xvdWRAcWlsaW4=",
+   "added": 1796496758663,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-05-leware-construction-company-of-florida",
    "title": "Akira lists Leware Construction Company of Florida",
@@ -12519,24 +12537,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/VGVybWluYWlzQG1lZHVzYWxvY2tlcg==",
    "added": 1795059627317,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-18-company-241",
-   "title": "N0n lists Company #241",
-   "target": "Company #241",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795040057690,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjQxQE4wbg==",
-   "added": 1795055947007,
    "auto": true,
    "timeKnown": true
   }
