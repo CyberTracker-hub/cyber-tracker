@@ -1,6 +1,24 @@
 {
- "lastRun": 1796496758663,
+ "lastRun": 1796500557159,
  "incidents": [
+  {
+   "id": "2026-12-05-idocket",
+   "title": "Wallstreet lists iDocket",
+   "target": "iDocket",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796484549255,
+   "summary": "Listed by Wallstreet on its leak site (sector: Professional Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/aURvY2tldEBXYWxsc3RyZWV0",
+   "added": 1796500557159,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-05-enteracloud",
    "title": "Qilin lists Enteracloud",
@@ -12521,24 +12539,6 @@
    "url": "https://dysruptionhub.com/cleveland-isd-texas-cyber-intrusion/?utm_source=rss",
    "added": 1795163536933,
    "auto": true
-  },
-  {
-   "id": "2026-11-18-terminais",
-   "title": "Medusalocker lists Terminais",
-   "target": "Terminais",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Mozambique",
-   "place": "",
-   "lat": -18.7,
-   "lon": 35.5,
-   "ts": 1795042861237,
-   "summary": "Listed by Medusalocker on its leak site (sector: Transportation). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VGVybWluYWlzQG1lZHVzYWxvY2tlcg==",
-   "added": 1795059627317,
-   "auto": true,
-   "timeKnown": true
   }
  ]
 }
