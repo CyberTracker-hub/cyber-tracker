@@ -1,6 +1,24 @@
 {
- "lastRun": 1796500557159,
+ "lastRun": 1796503837497,
  "incidents": [
+  {
+   "id": "2026-12-05-hunza-group",
+   "title": "Lamashtu lists Hunza Group",
+   "target": "Hunza Group",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Pakistan",
+   "place": "",
+   "lat": 30.4,
+   "lon": 69.3,
+   "ts": 1796488581235,
+   "summary": "Listed by Lamashtu on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/SHVuemEgR3JvdXBAbGFtYXNodHU=",
+   "added": 1796503837497,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-05-idocket",
    "title": "Wallstreet lists iDocket",
@@ -12522,23 +12540,6 @@
    "added": 1795067142960,
    "auto": true,
    "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-cleveland-independent-school-district",
-   "title": "Cleveland schools in Texas limit visitors after attempted cyber intrusion",
-   "target": "Cleveland Independent School District",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795046400000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "dysruptionhub.com",
-   "url": "https://dysruptionhub.com/cleveland-isd-texas-cyber-intrusion/?utm_source=rss",
-   "added": 1795163536933,
-   "auto": true
   }
  ]
 }
