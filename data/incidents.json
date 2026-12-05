@@ -1,6 +1,24 @@
 {
- "lastRun": 1796446948213,
+ "lastRun": 1796450417018,
  "incidents": [
+  {
+   "id": "2026-12-05-certificate-retrieval-system-nexent-inno",
+   "title": "Spirals lists Certificate Retrieval System | Nexent Innovations",
+   "target": "Certificate Retrieval System | Nexent Innovations",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796434569351,
+   "summary": "Listed by Spirals on its leak site (sector: Technology). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Q2VydGlmaWNhdGUgUmV0cmlldmFsIFN5c3RlbSB8IE5leGVudCBJbm5vdmF0aW9uc0BTcGlyYWxz",
+   "added": 1796450417018,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-04-consolidated-electrical-distributors",
    "title": "Takahashi lists Consolidated Electrical Distributors",
@@ -12518,24 +12536,6 @@
    "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjM1QE4wbg==",
-   "added": 1795055947007,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-18-company-234",
-   "title": "N0n lists Company #234",
-   "target": "Company #234",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United Kingdom",
-   "place": "",
-   "lat": 54.0,
-   "lon": -2.0,
-   "ts": 1795039799545,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjM0QE4wbg==",
    "added": 1795055947007,
    "auto": true,
    "timeKnown": true
