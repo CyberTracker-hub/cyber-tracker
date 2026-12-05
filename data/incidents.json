@@ -1,6 +1,24 @@
 {
- "lastRun": 1796459251817,
+ "lastRun": 1796462891052,
  "incidents": [
+  {
+   "id": "2026-12-05-turkish-airlines-business-class-services",
+   "title": "SoulGroup lists Turkish Airlines Business Class Services",
+   "target": "Turkish Airlines Business Class Services",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Turkey",
+   "place": "",
+   "lat": 39.0,
+   "lon": 35.2,
+   "ts": 1796444828151,
+   "summary": "Listed by SoulGroup on its leak site (sector: Transportation). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/VHVya2lzaCBBaXJsaW5lcyBCdXNpbmVzcyBDbGFzcyBTZXJ2aWNlc0BTb3VsR3JvdXA=",
+   "added": 1796462891052,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-05-graphic-packaging-international",
    "title": "Takahashi lists Graphic Packaging International",
@@ -12518,24 +12536,6 @@
    "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjM3QE4wbg==",
-   "added": 1795055947007,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-18-company-236",
-   "title": "N0n lists Company #236",
-   "target": "Company #236",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795039872846,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjM2QE4wbg==",
    "added": 1795055947007,
    "auto": true,
    "timeKnown": true
