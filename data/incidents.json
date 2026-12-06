@@ -1,6 +1,24 @@
 {
- "lastRun": 1796574262337,
+ "lastRun": 1796577761573,
  "incidents": [
+  {
+   "id": "2026-12-06-l",
+   "title": "Incransom lists L",
+   "target": "L",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796560294530,
+   "summary": "Listed by Incransom on its leak site. Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/TEBpbmNyYW5zb20=",
+   "added": 1796577761573,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-06-grebing-law",
    "title": "Qilin lists Grebing Law",
@@ -12518,24 +12536,6 @@
    "summary": "Listed by Fulcrumsec on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/R2lua2dvIEJpb3dvcmtzQGZ1bGNydW1zZWM=",
-   "added": 1795102948625,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-m-n-textiles-pvt-ltd",
-   "title": "Crypto24 lists M.N. Textiles (Pvt) Ltd",
-   "target": "M.N. Textiles (Pvt) Ltd",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Pakistan",
-   "place": "",
-   "lat": 30.4,
-   "lon": 69.3,
-   "ts": 1795084856326,
-   "summary": "Listed by Crypto24 on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/TS5OLiBUZXh0aWxlcyAoUHZ0KSBMdGRAY3J5cHRvMjQ=",
    "added": 1795102948625,
    "auto": true,
    "timeKnown": true
