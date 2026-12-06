@@ -1,5 +1,5 @@
 {
- "lastRun": 1796567644702,
+ "lastRun": 1796570556006,
  "incidents": [
   {
    "id": "2026-12-06-grebing-law",
@@ -162,6 +162,23 @@
    "added": 1796539445811,
    "auto": true,
    "timeKnown": true
+  },
+  {
+   "id": "2026-12-06-transnet-port-terminals-tpt",
+   "title": "Transnet Declares Force Majeure At All Container Terminals After Cyber Incident",
+   "target": "Transnet Port Terminals (TPT)",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "South Africa",
+   "place": "",
+   "lat": -30.6,
+   "lon": 22.9,
+   "ts": 1796515200000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "satrucker.co.za",
+   "url": "https://satrucker.co.za/transnet-force-majeure-navis-system-disruption/",
+   "added": 1796570556006,
+   "auto": true
   },
   {
    "id": "2026-12-05-mudajaya-group-berhad",
@@ -340,6 +357,24 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/VHVya2lzaCBBaXJsaW5lcyBCdXNpbmVzcyBDbGFzcyBTZXJ2aWNlc0BTb3VsR3JvdXA=",
    "added": 1796462891052,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-05-ochsner-health",
+   "title": "Redwire lists Ochsner Health",
+   "target": "Ochsner Health",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796444721503,
+   "summary": "Listed by Redwire on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/T2Noc25lciBIZWFsdGhAUmVkd2lyZQ==",
+   "added": 1796570556006,
    "auto": true,
    "timeKnown": true
   },
@@ -12501,42 +12536,6 @@
    "summary": "Listed by Crypto24 on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/TS5OLiBUZXh0aWxlcyAoUHZ0KSBMdGRAY3J5cHRvMjQ=",
-   "added": 1795102948625,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-trueblue",
-   "title": "Vortex lists TrueBlue",
-   "target": "TrueBlue",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795084547427,
-   "summary": "Listed by Vortex on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VHJ1ZUJsdWVAVm9ydGV4",
-   "added": 1795102948625,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-gensler",
-   "title": "Vortex lists Gensler",
-   "target": "Gensler",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795084510609,
-   "summary": "Listed by Vortex on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/R2Vuc2xlckBWb3J0ZXg=",
    "added": 1795102948625,
    "auto": true,
    "timeKnown": true
