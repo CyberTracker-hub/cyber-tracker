@@ -1,6 +1,24 @@
 {
- "lastRun": 1796532556323,
+ "lastRun": 1796539445811,
  "incidents": [
+  {
+   "id": "2026-12-06-estes-express-lines",
+   "title": "Emperador lists Estes Express Lines",
+   "target": "Estes Express Lines",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796521882013,
+   "summary": "Listed by Emperador on its leak site (sector: Transportation). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/RXN0ZXMgRXhwcmVzcyBMaW5lc0BlbXBlcmFkb3I=",
+   "added": 1796539445811,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-05-mudajaya-group-berhad",
    "title": "Lamashtu lists Mudajaya Group Berhad",
@@ -12519,24 +12537,6 @@
    "summary": "Listed by Krybit on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/d3d3LmxlYWRlcnNhbHVtaW5pdW0uYWVAa3J5Yml0",
-   "added": 1795070759255,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-pulsar",
-   "title": "Incransom lists Pulsar",
-   "target": "Pulsar",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795053387142,
-   "summary": "Listed by Incransom on its leak site (sector: Technology). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/UHVsc2FyQGluY3JhbnNvbQ==",
    "added": 1795070759255,
    "auto": true,
    "timeKnown": true
