@@ -1,6 +1,24 @@
 {
- "lastRun": 1796539445811,
+ "lastRun": 1796544029064,
  "incidents": [
+  {
+   "id": "2026-12-06-greece-takes-tax-portal-offline-4998e",
+   "title": "Greece takes tax portal offline after cyberattack on government systems",
+   "target": "",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Greece",
+   "place": "",
+   "lat": 39.1,
+   "lon": 21.8,
+   "ts": 1796536162000,
+   "summary": "Reported by Security Affairs. Open the report for details.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/204752/intelligence/greece-takes-tax-portal-offline-after-cyberattack-on-government-systems.html",
+   "added": 1796544029064,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-06-estes-express-lines",
    "title": "Emperador lists Estes Express Lines",
@@ -12520,24 +12538,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/d3d3LnNsZWVwYm94YnltaXJhY2xlLmNvbUBrcnliaXQ=",
    "added": 1795075555069,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-www-leadersaluminium-ae",
-   "title": "Krybit lists www.leadersaluminium.ae",
-   "target": "www.leadersaluminium.ae",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United Arab Emirates",
-   "place": "",
-   "lat": 23.4,
-   "lon": 53.8,
-   "ts": 1795053438197,
-   "summary": "Listed by Krybit on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/d3d3LmxlYWRlcnNhbHVtaW5pdW0uYWVAa3J5Yml0",
-   "added": 1795070759255,
    "auto": true,
    "timeKnown": true
   }
