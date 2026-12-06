@@ -1,6 +1,24 @@
 {
- "lastRun": 1796584845822,
+ "lastRun": 1796588019653,
  "incidents": [
+  {
+   "id": "2026-12-06-company-7-me-le-co",
+   "title": "OBSOFT lists Company #7 me*****le*****co.***",
+   "target": "Company #7 me*****le*****co.***",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796570543160,
+   "summary": "Listed by OBSOFT on its leak site. Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Q29tcGFueSAjNyBtZSoqKioqbGUqKioqKmNvLioqKkBPQlNPRlQ=",
+   "added": 1796588019653,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-06-kurume-intelligence-system",
    "title": "Spirals lists Kurume Intelligence System",
@@ -12517,24 +12535,6 @@
    "summary": "Listed by SoulGroup on its leak site (sector: Technology). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/QWRhcmlzIFRlY2hAU291bEdyb3Vw",
-   "added": 1795113705145,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-wiggins-childs-pantazis-fisher-goldfarb",
-   "title": "SoulGroup lists Wiggins, Childs, Pantazis, Fisher, & Goldfarb LLC",
-   "target": "Wiggins, Childs, Pantazis, Fisher, & Goldfarb LLC",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795096849029,
-   "summary": "Listed by SoulGroup on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/V2lnZ2lucywgQ2hpbGRzLCBQYW50YXppcywgRmlzaGVyLCAmIEdvbGRmYXJiIExMQ0BTb3VsR3JvdXA=",
    "added": 1795113705145,
    "auto": true,
    "timeKnown": true
