@@ -1,6 +1,24 @@
 {
- "lastRun": 1796511915804,
+ "lastRun": 1796517066805,
  "incidents": [
+  {
+   "id": "2026-12-05-mudajaya-group-berhad",
+   "title": "Lamashtu lists Mudajaya Group Berhad",
+   "target": "Mudajaya Group Berhad",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Malaysia",
+   "place": "",
+   "lat": 4.2,
+   "lon": 102.0,
+   "ts": 1796499631122,
+   "summary": "Listed by Lamashtu on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1",
+   "added": 1796517066805,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-05-unknown-united-states",
    "title": "Vexy Ransomware lists UNKNOWN - United States",
@@ -12519,24 +12537,6 @@
    "summary": "Listed by Incransom on its leak site (sector: Technology). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/UHVsc2FyQGluY3JhbnNvbQ==",
-   "added": 1795070759255,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-centered-co-ltd",
-   "title": "Incransom lists CENTERED CO., LTD.",
-   "target": "CENTERED CO., LTD.",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Japan",
-   "place": "",
-   "lat": 36.2,
-   "lon": 138.3,
-   "ts": 1795053367943,
-   "summary": "Listed by Incransom on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q0VOVEVSRUQgQ08uLCBMVEQuQGluY3JhbnNvbQ==",
    "added": 1795070759255,
    "auto": true,
    "timeKnown": true
