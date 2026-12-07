@@ -1,5 +1,5 @@
 {
- "lastRun": 1796660046323,
+ "lastRun": 1796664220577,
  "incidents": [
   {
    "id": "2026-12-07-lg-energy-solution-resumes-produ-55461",
@@ -16,6 +16,24 @@
    "source": "Security Affairs",
    "url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html",
    "added": 1796651769841,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-07-phmechanical-com",
+   "title": "Lockbit5 lists phmechanical.com",
+   "target": "phmechanical.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796645646902,
+   "summary": "Listed by Lockbit5 on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/cGhtZWNoYW5pY2FsLmNvbUBsb2NrYml0NQ==",
+   "added": 1796664220577,
    "auto": true,
    "timeKnown": true
   },
@@ -12516,24 +12534,6 @@
    "summary": "Listed by SoulGroup on its leak site (sector: Technology). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/TUVUTyBTeXN0ZW1zQFNvdWxHcm91cA==",
-   "added": 1795113705145,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-nephrology-associates",
-   "title": "SoulGroup lists Nephrology Associates",
-   "target": "Nephrology Associates",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795097534726,
-   "summary": "Listed by SoulGroup on its leak site (sector: Healthcare). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/TmVwaHJvbG9neSBBc3NvY2lhdGVzQFNvdWxHcm91cA==",
    "added": 1795113705145,
    "auto": true,
    "timeKnown": true
