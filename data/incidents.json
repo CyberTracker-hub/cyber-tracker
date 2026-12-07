@@ -1,6 +1,24 @@
 {
- "lastRun": 1796626894418,
+ "lastRun": 1796633134814,
  "incidents": [
+  {
+   "id": "2026-12-07-shipmonk",
+   "title": "Emperador lists ShipMonk",
+   "target": "ShipMonk",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796613708411,
+   "summary": "Listed by Emperador on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/U2hpcE1vbmtAZW1wZXJhZG9y",
+   "added": 1796633134814,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-06-kotak",
    "title": "Medusalocker lists Kotak",
@@ -12517,24 +12535,6 @@
    "summary": "Listed by SoulGroup on its leak site (sector: Technology). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q29kaW50ZXJAU291bEdyb3Vw",
-   "added": 1795113705145,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-boutinot-limited",
-   "title": "Aurora lists Boutinot Limited",
-   "target": "Boutinot Limited",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United Kingdom",
-   "place": "",
-   "lat": 54.0,
-   "lon": -2.0,
-   "ts": 1795097179847,
-   "summary": "Listed by Aurora on its leak site (sector: Agriculture and Food Production). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Qm91dGlub3QgTGltaXRlZEBhdXJvcmE=",
    "added": 1795113705145,
    "auto": true,
    "timeKnown": true
