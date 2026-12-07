@@ -1,6 +1,24 @@
 {
- "lastRun": 1796637550440,
+ "lastRun": 1796642023905,
  "incidents": [
+  {
+   "id": "2026-12-07-udo-renner-associates",
+   "title": "N0n lists Udo Renner & Associates",
+   "target": "Udo Renner & Associates",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Canada",
+   "place": "",
+   "lat": 56.1,
+   "lon": -106.3,
+   "ts": 1796625067994,
+   "summary": "Listed by N0n on its leak site (sector: Professional Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/VWRvIFJlbm5lciAmIEFzc29jaWF0ZXNATjBu",
+   "added": 1796642023905,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-07-shipmonk",
    "title": "Emperador lists ShipMonk",
@@ -12517,24 +12535,6 @@
    "summary": "Listed by SoulGroup on its leak site (sector: Healthcare). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/UGFyayBQbGFjZSBCZWhhdmlvcmFsIEhlYWx0aCBDYXJlQFNvdWxHcm91cA==",
-   "added": 1795113705145,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-codinter",
-   "title": "SoulGroup lists Codinter",
-   "target": "Codinter",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795097207805,
-   "summary": "Listed by SoulGroup on its leak site (sector: Technology). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29kaW50ZXJAU291bEdyb3Vw",
    "added": 1795113705145,
    "auto": true,
    "timeKnown": true
