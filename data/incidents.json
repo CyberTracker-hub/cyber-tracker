@@ -1,6 +1,24 @@
 {
- "lastRun": 1796684682418,
+ "lastRun": 1796687955210,
  "incidents": [
+  {
+   "id": "2026-12-07-forhealth-group-australia",
+   "title": "2027 Dataleaks lists ForHealth Group Australia",
+   "target": "ForHealth Group Australia",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Australia",
+   "place": "",
+   "lat": -25.3,
+   "lon": 133.8,
+   "ts": 1796671209347,
+   "summary": "Listed by 2027 Dataleaks on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Rm9ySGVhbHRoIEdyb3VwIEF1c3RyYWxpYUAyMDI3IERhdGFsZWFrcw==",
+   "added": 1796687955210,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-07-kkh-hagen-de",
    "title": "BrainCipher lists kkh-hagen.de",
@@ -12513,24 +12531,6 @@
    "url": "https://www.boursier.com/opcvm/actualites/generales/la-banque-delubac-cie-a-maitrise-une-intrusion-informatique-998678.html",
    "added": 1795441420896,
    "auto": true
-  },
-  {
-   "id": "2026-11-19-hackers-steal-data-of-1-6-millio-df29d",
-   "title": "Hackers steal data of 1.6 million SBC Medical Group customers",
-   "target": "",
-   "type": "breach",
-   "status": "confirmed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795127142000,
-   "summary": "Reported by BleepingComputer. Open the report for details.",
-   "source": "BleepingComputer",
-   "url": "https://www.bleepingcomputer.com/news/security/hackers-steal-data-of-16-million-sbc-medical-group-customers/",
-   "added": 1795127250326,
-   "auto": true,
-   "timeKnown": true
   }
  ]
 }
