@@ -1,6 +1,24 @@
 {
- "lastRun": 1796668189346,
+ "lastRun": 1796673680988,
  "incidents": [
+  {
+   "id": "2026-12-07-paloaltou-edu",
+   "title": "Incransom lists paloaltou.edu",
+   "target": "paloaltou.edu",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796658124805,
+   "summary": "Listed by Incransom on its leak site (sector: Education). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/cGFsb2FsdG91LmVkdUBpbmNyYW5zb20=",
+   "added": 1796673680988,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-07-genel-havac-l-k-a",
    "title": "SoulGroup lists Genel Havacılık A.Ş.",
@@ -2817,6 +2835,23 @@
    "source": "frenchbreaches.com",
    "url": "https://frenchbreaches.com/alertes/infomaniak-cyberattaque-fuite-donnees-hebergement-web-mx9jj4pp8u8nknjb2oj",
    "added": 1796651769841,
+   "auto": true
+  },
+  {
+   "id": "2026-12-04-highlands-school-district",
+   "title": "Pennsylvania’s Highlands School District cancels Monday classes amid possible cyber incident",
+   "target": "Highlands School District",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796342400000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "dysruptionhub.com",
+   "url": "https://dysruptionhub.com/highlands-school-district-pennsylvania-cyber-incident-closures/?utm_source=rss",
+   "added": 1796673680988,
    "auto": true
   },
   {
@@ -12494,42 +12529,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/S3V0YWsgUm9jayBMTFBAU2lsZW50UmFuc29tR3JvdXA=",
    "added": 1795127250326,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-chambourcy",
-   "title": "Incransom lists CHAMBOURCY",
-   "target": "CHAMBOURCY",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "France",
-   "place": "",
-   "lat": 46.6,
-   "lon": 2.3,
-   "ts": 1795109754168,
-   "summary": "Listed by Incransom on its leak site (sector: Government & Defense). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q0hBTUJPVVJDWUBpbmNyYW5zb20=",
-   "added": 1795127250326,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-19-uchealth",
-   "title": "Handsome Boy Hacking Club lists UCHealth",
-   "target": "UCHealth",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795108668710,
-   "summary": "Listed by Handsome Boy Hacking Club on its leak site (sector: Healthcare). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VUNIZWFsdGhASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg==",
-   "added": 1795124188317,
    "auto": true,
    "timeKnown": true
   }
