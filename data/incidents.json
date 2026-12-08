@@ -1,5 +1,5 @@
 {
- "lastRun": 1796746133366,
+ "lastRun": 1796750855827,
  "incidents": [
   {
    "id": "2026-12-08-f-rjulskrise-f-r-ikke-kj-pt-gave-f2a7b",
@@ -34,6 +34,24 @@
    "source": "The Record",
    "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
    "added": 1796742285504,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-08-h-j-langdon-co-pty-ltd",
+   "title": "Aurora lists H.J. Langdon & Co Pty Ltd",
+   "target": "H.J. Langdon & Co Pty Ltd",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Australia",
+   "place": "",
+   "lat": -25.3,
+   "lon": 133.8,
+   "ts": 1796733095075,
+   "summary": "Listed by Aurora on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/SC5KLiBMYW5nZG9uICYgQ28gUHR5IEx0ZEBhdXJvcmE=",
+   "added": 1796750855827,
    "auto": true,
    "timeKnown": true
   },
@@ -12509,24 +12527,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Z2VuaWNhLmNvbS52ZUBsb2NrYml0NQ==",
    "added": 1795277176775,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-21-dallas-fort-worth-fertility-associates",
-   "title": "Barracuda lists Dallas Fort Worth Fertility Associates",
-   "target": "Dallas Fort Worth Fertility Associates",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795247750636,
-   "summary": "Listed by Barracuda on its leak site (sector: Healthcare). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/RGFsbGFzIEZvcnQgV29ydGggRmVydGlsaXR5IEFzc29jaWF0ZXNAQmFycmFjdWRh",
-   "added": 1795264329629,
    "auto": true,
    "timeKnown": true
   }
