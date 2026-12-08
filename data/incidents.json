@@ -1,5 +1,5 @@
 {
- "lastRun": 1796733745202,
+ "lastRun": 1796738414432,
  "incidents": [
   {
    "id": "2026-12-08-woolworths-australia-website-off-9f818",
@@ -38,6 +38,24 @@
    "timeKnown": true
   },
   {
+   "id": "2026-12-08-benigar-corporaci-n",
+   "title": "Wallstreet lists Benigar Corporación",
+   "target": "Benigar Corporación",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Spain",
+   "place": "",
+   "lat": 40.4,
+   "lon": -3.7,
+   "ts": 1796720312281,
+   "summary": "Listed by Wallstreet on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/QmVuaWdhciBDb3Jwb3JhY2nDs25AV2FsbHN0cmVldA==",
+   "added": 1796738414432,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
    "id": "2026-12-08-woolworths-shuts-down-website-on-dc678",
    "title": "Woolworths shuts down website, online shopping after new breach",
    "target": "",
@@ -52,6 +70,24 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
    "added": 1796722520876,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-08-savant-care-oak-view-law-group-grmtech-g",
+   "title": "Morpheus lists SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP",
+   "target": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796715562069,
+   "summary": "Listed by Morpheus on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/U0FWQU5UIENBUkUgLyBPQUsgVklFVyBMQVcgR1JPVVAgLyBHUk1URUNIIEdST1VQQG1vcnBoZXVz",
+   "added": 1796738414432,
    "auto": true,
    "timeKnown": true
   },
@@ -12492,40 +12528,6 @@
    "source": "newswire.lk",
    "url": "https://www.newswire.lk/2026/11/22/department-of-motor-traffic-website-hit-by-cyber-attack/",
    "added": 1795422998506,
-   "auto": true
-  },
-  {
-   "id": "2026-11-21-chu-de-la-guadeloupe",
-   "title": "Le CHU de Guadeloupe victime d'une cyberattaque, une cellule de crise déclenchée",
-   "target": "CHU de la Guadeloupe",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "France",
-   "place": "",
-   "lat": 46.6,
-   "lon": 2.3,
-   "ts": 1795219200000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "rci.fm",
-   "url": "https://rci.fm/guadeloupe/infos/Sante/Le-CHU-de-Guadeloupe-victime-dune-cyberattaque-une-cellule-de-crise-declenchee",
-   "added": 1795422998506,
-   "auto": true
-  },
-  {
-   "id": "2026-11-21-cranston-police-department",
-   "title": "Cranston Police Department in Rhode Island shuts network after suspected cyber intrusion",
-   "target": "Cranston Police Department",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795219200000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "dysruptionhub.com",
-   "url": "https://dysruptionhub.com/cranston-police-suspected-cyber-intrusion/?utm_source=rss",
-   "added": 1795427727206,
    "auto": true
   }
  ]
