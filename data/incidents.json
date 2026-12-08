@@ -1,5 +1,5 @@
 {
- "lastRun": 1796729812751,
+ "lastRun": 1796733745202,
  "incidents": [
   {
    "id": "2026-12-08-woolworths-australia-website-off-9f818",
@@ -197,6 +197,23 @@
    "added": 1796729812751,
    "auto": true,
    "timeKnown": true
+  },
+  {
+   "id": "2026-12-08-paroisse-catholique-de-bremgarten",
+   "title": "Cyberangriff auf die Kirchgemeinde",
+   "target": "Paroisse catholique de Bremgarten",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Switzerland",
+   "place": "",
+   "lat": 46.8,
+   "lon": 8.2,
+   "ts": 1796688000000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "bremgarterbezirksanzeiger.ch",
+   "url": "https://bremgarterbezirksanzeiger.ch/cyberangriff-auf-die-kirchgemeinde",
+   "added": 1796733745202,
+   "auto": true
   },
   {
    "id": "2026-12-07-meridian-bioscience",
@@ -1680,6 +1697,23 @@
    "added": 1796450417018,
    "auto": true,
    "timeKnown": true
+  },
+  {
+   "id": "2026-12-05-siewert-kau-technologies-vertriebs-gmbh",
+   "title": "Siewert & Kau: Nach Insolvenz auch noch Cyberangriff (7.12.2026)",
+   "target": "Siewert & Kau Technologies Vertriebs GmbH",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Germany",
+   "place": "",
+   "lat": 51.1,
+   "lon": 10.4,
+   "ts": 1796428800000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "borncity.com",
+   "url": "https://borncity.com/blog/2026/12/08/siewert-kau-nach-insolvenz-auch-noch-cyberangriff-7-12-2026/",
+   "added": 1796733745202,
+   "auto": true
   },
   {
    "id": "2026-12-04-consolidated-electrical-distributors",
@@ -12493,41 +12527,6 @@
    "url": "https://dysruptionhub.com/cranston-police-suspected-cyber-intrusion/?utm_source=rss",
    "added": 1795427727206,
    "auto": true
-  },
-  {
-   "id": "2026-11-21-hugendubel",
-   "title": "Hacker legen Hugendubels Onlineshop nach Cyberangriff lahm",
-   "target": "Hugendubel",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "Germany",
-   "place": "",
-   "lat": 51.1,
-   "lon": 10.4,
-   "ts": 1795219200000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "suaragarut.id",
-   "url": "https://suaragarut.id/de/hacker-angriff-hugendubel-onlineshop",
-   "added": 1795432086165,
-   "auto": true
-  },
-  {
-   "id": "2026-11-20-drop-1-casanare-pajonal-putumayo-and-uru",
-   "title": "Whitearmor lists DROP 1 — CASANARE, PAJONAL, PUTUMAYO AND URUS — 8,000 PATIENTS, 4,000 INVOICES, ",
-   "target": "DROP 1 — CASANARE, PAJONAL, PUTUMAYO AND URUS — 8,000 PATIENTS, 4,000 INVOICES, ",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Colombia",
-   "place": "",
-   "lat": 4.6,
-   "lon": -74.3,
-   "ts": 1795218877944,
-   "summary": "Listed by Whitearmor on its leak site (sector: Healthcare). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/RFJPUCAxIOKAlCBDQVNBTkFSRSwgUEFKT05BTCwgUFVUVU1BWU8gQU5EIFVSVVMg4oCUIDgsMDAwIFBBVElFTlRTLCA0LDAwMCBJTlZPSUNFUywgNyw3MzMgQ1JFRC4uLkBXaGl0ZWFybW9y",
-   "added": 1795234678144,
-   "auto": true,
-   "timeKnown": true
   }
  ]
 }
