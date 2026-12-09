@@ -1,6 +1,24 @@
 {
- "lastRun": 1796798599036,
+ "lastRun": 1796806339586,
  "incidents": [
+  {
+   "id": "2026-12-09-radiologie-et-imagerie-m-dicale-de-la-ca",
+   "title": "Incransom lists Radiologie et Imagerie médicale de la Capitale",
+   "target": "Radiologie et Imagerie médicale de la Capitale",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Canada",
+   "place": "",
+   "lat": 56.1,
+   "lon": -106.3,
+   "ts": 1796784125091,
+   "summary": "Listed by Incransom on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/UmFkaW9sb2dpZSBldCBJbWFnZXJpZSBtw6lkaWNhbGUgZGUgbGEgQ2FwaXRhbGVAaW5jcmFuc29t",
+   "added": 1796806339586,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-09-south-korea-singapore-hong-kong-bc27b",
    "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
@@ -12512,24 +12530,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Y2h1LWJvcmRlYXV4LmZyQFNjYXJsZXR0Z3JvdXA=",
    "added": 1795408470226,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-22-agenzia-agor-societ-cooperativa-sociale",
-   "title": "Panzer lists Agenzia Agorà Società Cooperativa Sociale",
-   "target": "Agenzia Agorà Società Cooperativa Sociale",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Italy",
-   "place": "",
-   "lat": 42.8,
-   "lon": 12.6,
-   "ts": 1795388138559,
-   "summary": "Listed by Panzer on its leak site (sector: Other). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/QWdlbnppYSBBZ29yw6AgU29jaWV0w6AgQ29vcGVyYXRpdmEgU29jaWFsZUBQYW56ZXI=",
-   "added": 1795403994478,
    "auto": true,
    "timeKnown": true
   }
