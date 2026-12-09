@@ -1,6 +1,24 @@
 {
- "lastRun": 1796855405470,
+ "lastRun": 1796859539162,
  "incidents": [
+  {
+   "id": "2026-12-09-seguros-atlas",
+   "title": "Qilin lists Seguros Atlas",
+   "target": "Seguros Atlas",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Mexico",
+   "place": "",
+   "lat": 23.6,
+   "lon": -102.5,
+   "ts": 1796842583303,
+   "summary": "Listed by Qilin on its leak site (sector: Financial Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/U2VndXJvcyBBdGxhc0BxaWxpbg==",
+   "added": 1796859539162,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-09-wickes",
    "title": "N0n lists Wickes",
@@ -12511,24 +12529,6 @@
    "summary": "Listed by Safepay on its leak site (sector: Professional Services). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/c3BpZWdlbGJlcmcuY29tQHNhZmVwYXk=",
-   "added": 1795448907495,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-23-paisarnmetal-com",
-   "title": "Safepay lists paisarnmetal.com",
-   "target": "paisarnmetal.com",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Thailand",
-   "place": "",
-   "lat": 15.9,
-   "lon": 101.0,
-   "ts": 1795432786995,
-   "summary": "Listed by Safepay on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/cGFpc2Fybm1ldGFsLmNvbUBzYWZlcGF5",
    "added": 1795448907495,
    "auto": true,
    "timeKnown": true
