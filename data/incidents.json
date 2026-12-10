@@ -1,6 +1,24 @@
 {
- "lastRun": 1796939599042,
+ "lastRun": 1796944914464,
  "incidents": [
+  {
+   "id": "2026-12-10-michaels-com",
+   "title": "Azur lists Michaels.com",
+   "target": "Michaels.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796927775052,
+   "summary": "Listed by Azur on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/TWljaGFlbHMuY29tQGF6dXI=",
+   "added": 1796944914464,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-10-stadtbau-amberg",
    "title": "Qilin lists Stadtbau Amberg",
@@ -12514,24 +12532,6 @@
    "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjgzQE4wbg==",
-   "added": 1795629856211,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-25-company-282",
-   "title": "N0n lists Company #282",
-   "target": "Company #282",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Italy",
-   "place": "",
-   "lat": 42.8,
-   "lon": 12.6,
-   "ts": 1795614930915,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjgyQE4wbg==",
    "added": 1795629856211,
    "auto": true,
    "timeKnown": true
