@@ -1,6 +1,42 @@
 {
- "lastRun": 1796878166156,
+ "lastRun": 1796884484932,
  "incidents": [
+  {
+   "id": "2026-12-10-clickbus",
+   "title": "Whitearmor lists Clickbus",
+   "target": "Clickbus",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Brazil",
+   "place": "",
+   "lat": -14.2,
+   "lon": -51.9,
+   "ts": 1796867920910,
+   "summary": "Listed by Whitearmor on its leak site (sector: Transportation). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Q2xpY2tidXNAV2hpdGVhcm1vcg==",
+   "added": 1796884484932,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-10-pt-royal-sutan-agung",
+   "title": "Orova lists PT. Royal Sutan Agung",
+   "target": "PT. Royal Sutan Agung",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Indonesia",
+   "place": "",
+   "lat": -2.5,
+   "lon": 118.0,
+   "ts": 1796867567726,
+   "summary": "Listed by Orova on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/UFQuIFJveWFsIFN1dGFuIEFndW5nQE9yb3Zh",
+   "added": 1796884484932,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-10-bio-security",
    "title": "Genesis lists Bio Security",
@@ -12496,42 +12532,6 @@
    "url": "https://fuitesinfos.fr/article/2026-11-25-inmac-wstore",
    "added": 1795703614466,
    "auto": true
-  },
-  {
-   "id": "2026-11-23-nationwide-it-services-inc",
-   "title": "Rhysida lists Nationwide IT Services, Inc.",
-   "target": "Nationwide IT Services, Inc.",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795476221837,
-   "summary": "Listed by Rhysida on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/TmF0aW9ud2lkZSBJVCBTZXJ2aWNlcywgSW5jLkByaHlzaWRh",
-   "added": 1795491791490,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-23-yahoo",
-   "title": "Medusalocker lists Yahoo",
-   "target": "Yahoo",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Brazil",
-   "place": "",
-   "lat": -14.2,
-   "lon": -51.9,
-   "ts": 1795476080950,
-   "summary": "Listed by Medusalocker on its leak site (sector: Technology). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/WWFob29AbWVkdXNhbG9ja2Vy",
-   "added": 1795491791490,
-   "auto": true,
-   "timeKnown": true
   }
  ]
 }
