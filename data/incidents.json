@@ -1,6 +1,24 @@
 {
- "lastRun": 1796949012127,
+ "lastRun": 1796955537645,
  "incidents": [
+  {
+   "id": "2026-12-10-lbb-treuhand",
+   "title": "Bravox lists LBB Treuhand",
+   "target": "LBB Treuhand",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Germany",
+   "place": "",
+   "lat": 51.1,
+   "lon": 10.4,
+   "ts": 1796938587362,
+   "summary": "Listed by Bravox on its leak site (sector: Financial Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/TEJCIFRyZXVoYW5kQGJyYXZveA==",
+   "added": 1796955537645,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-10-farah-farah",
    "title": "2027 Dataleaks lists Farah & Farah",
@@ -12515,24 +12533,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/RWxwcm8gR21iSEBhdXJvcmE=",
    "added": 1795632870320,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-25-latin-america-sees-cyberattacks-7c0a3",
-   "title": "Latin America Sees Cyberattacks on Ports, Pipelines & Manufacturing",
-   "target": "",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795615200000,
-   "summary": "Reported by Dark Reading. Open the report for details.",
-   "source": "Dark Reading",
-   "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
-   "added": 1795619088999,
    "auto": true,
    "timeKnown": true
   }
