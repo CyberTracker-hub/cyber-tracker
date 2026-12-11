@@ -1,5 +1,5 @@
 {
- "lastRun": 1797028819355,
+ "lastRun": 1797032938099,
  "incidents": [
   {
    "id": "2026-12-11-ryanair-data-breach-at-payment-p-4de13",
@@ -16,6 +16,24 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
    "added": 1797024534411,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-11-tracerfy-fastappend",
+   "title": "Emperador lists Tracerfy / FastAppend",
+   "target": "Tracerfy / FastAppend",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797016886168,
+   "summary": "Listed by Emperador on its leak site (sector: Technology). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/VHJhY2VyZnkgLyBGYXN0QXBwZW5kQGVtcGVyYWRvcg==",
+   "added": 1797032938099,
    "auto": true,
    "timeKnown": true
   },
@@ -12521,24 +12539,6 @@
    "url": "https://www.bbc.com/news/articles/c8wy5p6pv2e2o",
    "added": 1795777940721,
    "auto": true
-  },
-  {
-   "id": "2026-11-27-cyberattack-disrupts-global-news-f9571",
-   "title": "Cyberattack disrupts global news distribution platform at France’s AFP",
-   "target": "",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "France",
-   "place": "",
-   "lat": 46.6,
-   "lon": 2.3,
-   "ts": 1795737600000,
-   "summary": "Reported by The Record. Open the report for details.",
-   "source": "The Record",
-   "url": "https://therecord.media/france-afp-hit-by-cyberattack",
-   "added": 1795781829309,
-   "auto": true,
-   "timeKnown": true
   }
  ]
 }
