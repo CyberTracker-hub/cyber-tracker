@@ -1,6 +1,24 @@
 {
- "lastRun": 1796998820695,
+ "lastRun": 1797004481609,
  "incidents": [
+  {
+   "id": "2026-12-11-in-other-news-cyber-command-hack-4a02f",
+   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+   "target": "",
+   "type": "breach",
+   "status": "confirmed",
+   "country": "China",
+   "place": "",
+   "lat": 35.9,
+   "lon": 104.2,
+   "ts": 1797002718000,
+   "summary": "Reported by SecurityWeek. Open the report for details.",
+   "source": "SecurityWeek",
+   "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
+   "added": 1797004481609,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-11-consumer-gift-card-balances-are-e2ed7",
    "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
@@ -12515,23 +12533,6 @@
    "source": "thestandard.com.hk",
    "url": "https://www.thestandard.com.hk/news/article/349788/Convoy-Financial-reports-cyber-incident-no-evidence-of-affected-policies-or-MPF-accounts",
    "added": 1795714825960,
-   "auto": true
-  },
-  {
-   "id": "2026-11-26-prefeitura-de-taquariva",
-   "title": "Prefeitura de Taquarivaí sofre ataque cibernético | G1",
-   "target": "Prefeitura de Taquarivaí",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "Brazil",
-   "place": "",
-   "lat": -14.2,
-   "lon": -51.9,
-   "ts": 1795651200000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "g1.globo.com",
-   "url": "https://g1.globo.com/sp/itapetininga-regiao/noticia/2026/11/27/prefeitura-de-taquarivai-sofre-ataque-cibernetico.ghtml",
-   "added": 1795786754716,
    "auto": true
   }
  ]
