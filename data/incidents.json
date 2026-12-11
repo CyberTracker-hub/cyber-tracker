@@ -1,6 +1,24 @@
 {
- "lastRun": 1796944914464,
+ "lastRun": 1796949012127,
  "incidents": [
+  {
+   "id": "2026-12-10-farah-farah",
+   "title": "2027 Dataleaks lists Farah & Farah",
+   "target": "Farah & Farah",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1796930411304,
+   "summary": "Listed by 2027 Dataleaks on its leak site (sector: Professional Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/RmFyYWggJiBGYXJhaEAyMDI3IERhdGFsZWFrcw==",
+   "added": 1796949012127,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-10-michaels-com",
    "title": "Azur lists Michaels.com",
@@ -12515,24 +12533,6 @@
    "source": "Dark Reading",
    "url": "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
    "added": 1795619088999,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-25-company-283",
-   "title": "N0n lists Company #283",
-   "target": "Company #283",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795615000783,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjgzQE4wbg==",
-   "added": 1795629856211,
    "auto": true,
    "timeKnown": true
   }
