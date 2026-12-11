@@ -1,5 +1,5 @@
 {
- "lastRun": 1797004481609,
+ "lastRun": 1797010174786,
  "incidents": [
   {
    "id": "2026-12-11-in-other-news-cyber-command-hack-4a02f",
@@ -34,6 +34,42 @@
    "source": "The Record",
    "url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
    "added": 1796998820695,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-11-the-schiettinger",
+   "title": "Qilin lists The Schiettinger",
+   "target": "The Schiettinger",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Germany",
+   "place": "",
+   "lat": 51.1,
+   "lon": 10.4,
+   "ts": 1796993556703,
+   "summary": "Listed by Qilin on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/VGhlIFNjaGlldHRpbmdlckBxaWxpbg==",
+   "added": 1797010174786,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-11-wallenpaupack-area-school-district",
+   "title": "Barracuda lists Wallenpaupack Area School District",
+   "target": "Wallenpaupack Area School District",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Panama",
+   "place": "",
+   "lat": 8.5,
+   "lon": -80.8,
+   "ts": 1796989877556,
+   "summary": "Listed by Barracuda on its leak site (sector: Education). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/V2FsbGVucGF1cGFjayBBcmVhIFNjaG9vbCBEaXN0cmljdEBCYXJyYWN1ZGE=",
+   "added": 1797010174786,
    "auto": true,
    "timeKnown": true
   },
@@ -1652,6 +1688,23 @@
    "source": "aktu.news",
    "url": "https://www.aktu.news/kyberneticky-utok-ochromil-weby-ministerstva-vnitra-policie-i-hasicu-resort-odpojil-sve-systemy",
    "added": 1796998820695,
+   "auto": true
+  },
+  {
+   "id": "2026-12-10-travis-perkins",
+   "title": "Northampton builders merchant Travis Perkins hit by cyber-attack",
+   "target": "Travis Perkins",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "United Kingdom",
+   "place": "",
+   "lat": 54.0,
+   "lon": -2.0,
+   "ts": 1796860800000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "bbc.com",
+   "url": "https://www.bbc.com/news/articles/c95y1znl3k70o",
+   "added": 1797010174786,
    "auto": true
   },
   {
@@ -12483,57 +12536,6 @@
    "added": 1795669738228,
    "auto": true,
    "timeKnown": true
-  },
-  {
-   "id": "2026-11-26-autorit-di-sistema-portuale-del-mar-tirr",
-   "title": "Attacco informatico alla rete dell'AdSP - Telegranducato di Toscana",
-   "target": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "Italy",
-   "place": "",
-   "lat": 42.8,
-   "lon": 12.6,
-   "ts": 1795651200000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "telegranducato.it",
-   "url": "https://www.telegranducato.it/2026/11/26/attacco-informatico-alla-rete-delladsp/",
-   "added": 1795703614466,
-   "auto": true
-  },
-  {
-   "id": "2026-11-26-opco-ep",
-   "title": "Cyberattaque chez Opco EP, l'organisme de formation qui accompagne 442 700 entreprises suspend plusieurs services",
-   "target": "Opco EP",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "France",
-   "place": "",
-   "lat": 46.6,
-   "lon": 2.3,
-   "ts": 1795651200000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "frenchbreaches.com",
-   "url": "https://frenchbreaches.com/alertes/cyberattaque-opco-ep-incident-cybersecurite-mwxj8zy3wjnpievi9j",
-   "added": 1795707338175,
-   "auto": true
-  },
-  {
-   "id": "2026-11-26-convoy-financial-services-limited-cfs",
-   "title": "Convoy Financial reports cyber incident; no evidence of affected policies or MPF accounts",
-   "target": "Convoy Financial Services Limited (CFS)",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "Hong Kong",
-   "place": "",
-   "lat": 22.3,
-   "lon": 114.2,
-   "ts": 1795651200000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "thestandard.com.hk",
-   "url": "https://www.thestandard.com.hk/news/article/349788/Convoy-Financial-reports-cyber-incident-no-evidence-of-affected-policies-or-MPF-accounts",
-   "added": 1795714825960,
-   "auto": true
   }
  ]
 }
