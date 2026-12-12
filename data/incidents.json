@@ -1,6 +1,24 @@
 {
- "lastRun": 1797097612638,
+ "lastRun": 1797100923922,
  "incidents": [
+  {
+   "id": "2026-12-12-eve-online-data-breach-exposes-p-d39a5",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "target": "",
+   "type": "breach",
+   "status": "confirmed",
+   "country": "Iceland",
+   "place": "",
+   "lat": 64.9,
+   "lon": -19.0,
+   "ts": 1797097856000,
+   "summary": "Reported by BleepingComputer. Open the report for details.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "added": 1797100923922,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-12-donor-alliance",
    "title": "Rhysida lists Donor Alliance",
@@ -12524,24 +12542,6 @@
    "summary": "Listed by Pear on its leak site. Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/S29uaWNvbSwgSW5jLkBwZWFy",
-   "added": 1795876202756,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-28-mcglynn-mcglynn",
-   "title": "Pear lists McGlynn & McGlynn",
-   "target": "McGlynn & McGlynn",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1795859431225,
-   "summary": "Listed by Pear on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/TWNHbHlubiAmIE1jR2x5bm5AcGVhcg==",
    "added": 1795876202756,
    "auto": true,
    "timeKnown": true
