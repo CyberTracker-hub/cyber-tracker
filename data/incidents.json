@@ -1,6 +1,24 @@
 {
- "lastRun": 1797084623423,
+ "lastRun": 1797089208657,
  "incidents": [
+  {
+   "id": "2026-12-12-donor-alliance",
+   "title": "Rhysida lists Donor Alliance",
+   "target": "Donor Alliance",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797072632800,
+   "summary": "Listed by Rhysida on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/RG9ub3IgQWxsaWFuY2VAcmh5c2lkYQ==",
+   "added": 1797089208657,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-12-fallon-county-federal-credit-union",
    "title": "Akira lists Fallon County Federal Credit Union",
@@ -12525,24 +12543,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/TWNHbHlubiAmIE1jR2x5bm5AcGVhcg==",
    "added": 1795876202756,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-28-multotec",
-   "title": "Rhysida lists Multotec",
-   "target": "Multotec",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "South Africa",
-   "place": "",
-   "lat": -30.6,
-   "lon": 22.9,
-   "ts": 1795855299008,
-   "summary": "Listed by Rhysida on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/TXVsdG90ZWNAcmh5c2lkYQ==",
-   "added": 1795873145615,
    "auto": true,
    "timeKnown": true
   }
