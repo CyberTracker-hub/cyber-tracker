@@ -1,5 +1,5 @@
 {
- "lastRun": 1797066042738,
+ "lastRun": 1797070941418,
  "incidents": [
   {
    "id": "2026-12-12-pst-etterforsker-hackerangrep-mo-26ad9",
@@ -16,6 +16,24 @@
    "source": "VG",
    "url": "https://www.vg.no/nyheter/i/GPaoA4/pst-etterforsker-hackerangrep-mot-norske-kjoeleanlegg?utm_medium=rss",
    "added": 1797060740161,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-12-redbridgedta-com",
+   "title": "Scarlettgroup lists redbridgedta.com",
+   "target": "redbridgedta.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United Kingdom",
+   "place": "",
+   "lat": 54.0,
+   "lon": -2.0,
+   "ts": 1797053314960,
+   "summary": "Listed by Scarlettgroup on its leak site (sector: Professional Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/cmVkYnJpZGdlZHRhLmNvbUBTY2FybGV0dGdyb3Vw",
+   "added": 1797070941418,
    "auto": true,
    "timeKnown": true
   },
@@ -12519,24 +12537,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/YXZpc3BsQGlhaDY0Nzc=",
    "added": 1795804668192,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-27-usas-luftforsvars-skytjeneste-ha-e7880",
-   "title": "USAs luftforsvars skytjeneste hacket",
-   "target": "",
-   "type": "breach",
-   "status": "confirmed",
-   "country": "Norway",
-   "place": "",
-   "lat": 61.0,
-   "lon": 8.5,
-   "ts": 1795780828000,
-   "summary": "Reported by Digi.no. Open the report for details.",
-   "source": "Digi.no",
-   "url": "https://www.digi.no/sikkerhet/reuters-usas-luftforsvars-skytjeneste-hacket/7189491",
-   "added": 1795781829309,
    "auto": true,
    "timeKnown": true
   }
