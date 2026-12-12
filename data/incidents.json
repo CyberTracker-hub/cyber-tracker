@@ -1,6 +1,24 @@
 {
- "lastRun": 1797043133684,
+ "lastRun": 1797049088521,
  "incidents": [
+  {
+   "id": "2026-12-11-mono-wind-casino",
+   "title": "Bravox lists Mono Wind Casino",
+   "target": "Mono Wind Casino",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797028919523,
+   "summary": "Listed by Bravox on its leak site (sector: Hospitality). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/TW9ubyBXaW5kIENhc2lub0BicmF2b3g=",
+   "added": 1797049088521,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-11-hubbard-supply",
    "title": "Play lists Hubbard Supply",
@@ -12520,24 +12538,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/VGhvbWFzIE1vcmUgVW5pdmVyc2l0eUBxaWxpbg==",
    "added": 1795777940721,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-27-switzerland-confirms-ai-assisted-bdba9",
-   "title": "Switzerland Confirms AI-Assisted Cyberattacks Breached Critical Infrastructure Operators",
-   "target": "",
-   "type": "breach",
-   "status": "confirmed",
-   "country": "Switzerland",
-   "place": "",
-   "lat": 46.8,
-   "lon": 8.2,
-   "ts": 1795759460000,
-   "summary": "Reported by The Hacker News. Open the report for details.",
-   "source": "The Hacker News",
-   "url": "https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-   "added": 1795761306677,
    "auto": true,
    "timeKnown": true
   }
