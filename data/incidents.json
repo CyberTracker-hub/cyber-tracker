@@ -1,6 +1,42 @@
 {
- "lastRun": 1797079378490,
+ "lastRun": 1797084623423,
  "incidents": [
+  {
+   "id": "2026-12-12-fallon-county-federal-credit-union",
+   "title": "Akira lists Fallon County Federal Credit Union",
+   "target": "Fallon County Federal Credit Union",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797065948387,
+   "summary": "Listed by Akira on its leak site (sector: Financial Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/RmFsbG9uIENvdW50eSBGZWRlcmFsIENyZWRpdCBVbmlvbkBha2lyYQ==",
+   "added": 1797084623423,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-12-bob-rogers-travel-inc",
+   "title": "Akira lists Bob Rogers Travel, Inc",
+   "target": "Bob Rogers Travel, Inc",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797065928577,
+   "summary": "Listed by Akira on its leak site (sector: Hospitality). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Qm9iIFJvZ2VycyBUcmF2ZWwsIEluY0Bha2lyYQ==",
+   "added": 1797084623423,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-12-aafaq-ae",
    "title": "Lockbit5 lists aafaq.ae",
@@ -12509,40 +12545,6 @@
    "added": 1795873145615,
    "auto": true,
    "timeKnown": true
-  },
-  {
-   "id": "2026-11-28-3tecnos-tecnologia",
-   "title": "Jornal Sergipe Verdade on Instagram: \"Prefeituras de Sergipe enfrentaram dificuldades para fechar a folha de pagamento de novembro depois qu",
-   "target": "3Tecnos Tecnologia",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "Brazil",
-   "place": "",
-   "lat": -14.2,
-   "lon": -51.9,
-   "ts": 1795824000000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "instagram.com",
-   "url": "https://www.instagram.com/reel/DgSLWYgON5y/",
-   "added": 1795873145615,
-   "auto": true
-  },
-  {
-   "id": "2026-11-28-ville-d-olching",
-   "title": "Kitas lahmgelegt, Daten gestohlen: großflächiger Hacker-Angriff auf Olching - Stadt warnt ihre Bürger",
-   "target": "Ville d'Olching",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "Germany",
-   "place": "",
-   "lat": 51.1,
-   "lon": 10.4,
-   "ts": 1795824000000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "merkur.de",
-   "url": "https://www.merkur.de/lokales/fuerstenfeldbruck/olching-ort29215/kitas-lahmgelegt-daten-gestohlen-grossflaechiger-hacker-angriff-auf-die-stadt-olching-internet-cyber-94611729.html",
-   "added": 1796039177611,
-   "auto": true
   }
  ]
 }
