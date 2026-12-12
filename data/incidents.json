@@ -1,6 +1,24 @@
 {
- "lastRun": 1797049088521,
+ "lastRun": 1797054846764,
  "incidents": [
+  {
+   "id": "2026-12-12-cegedim-com",
+   "title": "Scarlettgroup lists cegedim.com",
+   "target": "cegedim.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "France",
+   "place": "",
+   "lat": 46.6,
+   "lon": 2.3,
+   "ts": 1797035684958,
+   "summary": "Listed by Scarlettgroup on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Y2VnZWRpbS5jb21AU2NhcmxldHRncm91cA==",
+   "added": 1797054846764,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-11-mono-wind-casino",
    "title": "Bravox lists Mono Wind Casino",
@@ -12520,24 +12538,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/c2lnbmF0dXJlbGV4LmNvbUBQdXBwZXRlZXI=",
    "added": 1795781829309,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-27-thomas-more-university",
-   "title": "Qilin lists Thomas More University",
-   "target": "Thomas More University",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Belgium",
-   "place": "",
-   "lat": 50.6,
-   "lon": 4.5,
-   "ts": 1795761867409,
-   "summary": "Listed by Qilin on its leak site (sector: Education). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VGhvbWFzIE1vcmUgVW5pdmVyc2l0eUBxaWxpbg==",
-   "added": 1795777940721,
    "auto": true,
    "timeKnown": true
   }
