@@ -1,6 +1,24 @@
 {
- "lastRun": 1797159600724,
+ "lastRun": 1797163591151,
  "incidents": [
+  {
+   "id": "2026-12-13-sasol-com",
+   "title": "Scarlettgroup lists sasol.com",
+   "target": "sasol.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "South Africa",
+   "place": "",
+   "lat": -30.6,
+   "lon": 22.9,
+   "ts": 1797146816216,
+   "summary": "Listed by Scarlettgroup on its leak site (sector: Energy & Utilities). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/c2Fzb2wuY29tQFNjYXJsZXR0Z3JvdXA=",
+   "added": 1797163591151,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-13-marchofdimes-org",
    "title": "Scarlettgroup lists marchofdimes.org",
@@ -12530,23 +12548,6 @@
    "source": "wsfa.com",
    "url": "https://www.wsfa.com/2026/11/30/rsa-identifies-attempted-cyberattack-its-systems/",
    "added": 1796067756367,
-   "auto": true
-  },
-  {
-   "id": "2026-11-30-kubii",
-   "title": "Kubii : un pirate accède aux données clients du spécialiste français du Raspberry Pi",
-   "target": "Kubii",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "France",
-   "place": "",
-   "lat": 46.6,
-   "lon": 2.3,
-   "ts": 1795996800000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "cyberattaque.org",
-   "url": "https://www.cyberattaque.org/kubii-un-pirate-accede-aux-donnees-clients-du-specialiste-francais-du-raspberry-pi/",
-   "added": 1796074036006,
    "auto": true
   }
  ]
