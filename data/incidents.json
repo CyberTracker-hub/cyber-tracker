@@ -1,6 +1,24 @@
 {
- "lastRun": 1797134665389,
+ "lastRun": 1797141868645,
  "incidents": [
+  {
+   "id": "2026-12-13-marchofdimes-org",
+   "title": "Scarlettgroup lists marchofdimes.org",
+   "target": "marchofdimes.org",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797120192477,
+   "summary": "Listed by Scarlettgroup on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/bWFyY2hvZmRpbWVzLm9yZ0BTY2FybGV0dGdyb3Vw",
+   "added": 1797141868645,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-12-p-le-co-conception",
    "title": "Alduin lists Pôle Éco-conception",
@@ -12529,24 +12547,6 @@
    "url": "https://www.portofrotterdam.com/en/news-and-press-releases/port-rotterdam-authority-investigates-cyber-incident",
    "added": 1796119348077,
    "auto": true
-  },
-  {
-   "id": "2026-11-29-www-laalaalkuwait-com",
-   "title": "Eclipse lists www.laalaalkuwait.com",
-   "target": "www.laalaalkuwait.com",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Kuwait",
-   "place": "",
-   "lat": 29.3,
-   "lon": 47.5,
-   "ts": 1795981892812,
-   "summary": "Listed by Eclipse on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/d3d3LmxhYWxhYWxrdXdhaXQuY29tQEVjbGlwc2U=",
-   "added": 1795997316897,
-   "auto": true,
-   "timeKnown": true
   }
  ]
 }
