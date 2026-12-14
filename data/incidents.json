@@ -1,6 +1,24 @@
 {
- "lastRun": 1797227403655,
+ "lastRun": 1797234252537,
  "incidents": [
+  {
+   "id": "2026-12-14-ryboa-haima-trading-co-llc",
+   "title": "Spacebears lists RYBOA HAIMA TRADING CO LLC",
+   "target": "RYBOA HAIMA TRADING CO LLC",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United Arab Emirates",
+   "place": "",
+   "lat": 23.4,
+   "lon": 53.8,
+   "ts": 1797217132688,
+   "summary": "Listed by Spacebears on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/UllCT0EgSEFJTUEgVFJBRElORyBDTyBMTENAc3BhY2ViZWFycw==",
+   "added": 1797234252537,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-14-atlantique-caisses-syst-mes-acs",
    "title": "Alduin lists Atlantique Caisses Systèmes (ACS)",
@@ -12508,24 +12526,6 @@
    "summary": "Listed by Kotik on its leak site (sector: Technology). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/am9pbmF1dG9waWxvdC5jb21AS290aWs=",
-   "added": 1796119348077,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-01-socswireless-com",
-   "title": "Kotik lists socswireless.com",
-   "target": "socswireless.com",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796096514332,
-   "summary": "Listed by Kotik on its leak site (sector: Technology). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/c29jc3dpcmVsZXNzLmNvbUBLb3Rpaw==",
    "added": 1796119348077,
    "auto": true,
    "timeKnown": true
