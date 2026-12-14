@@ -1,6 +1,24 @@
 {
- "lastRun": 1797203447477,
+ "lastRun": 1797207496751,
  "incidents": [
+  {
+   "id": "2026-12-13-meca-therapies",
+   "title": "Incransom lists MECA Therapies",
+   "target": "MECA Therapies",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797190762957,
+   "summary": "Listed by Incransom on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/TUVDQSBUaGVyYXBpZXNAaW5jcmFuc29t",
+   "added": 1797207496751,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-13-better-properties-eastside",
    "title": "N0n lists Better Properties Eastside",
@@ -12509,24 +12527,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/SGlyc2NobGVyIEZsZWlzY2hlckBTaWxlbnRSYW5zb21Hcm91cA==",
    "added": 1796101384710,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-30-instrumetrics-engineering-ltd",
-   "title": "Bravox lists Instrumetrics Engineering Ltd",
-   "target": "Instrumetrics Engineering Ltd",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Israel",
-   "place": "",
-   "lat": 31.0,
-   "lon": 34.9,
-   "ts": 1796075187395,
-   "summary": "Listed by Bravox on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/SW5zdHJ1bWV0cmljcyBFbmdpbmVlcmluZyBMdGRAYnJhdm94",
-   "added": 1796093992895,
    "auto": true,
    "timeKnown": true
   }
