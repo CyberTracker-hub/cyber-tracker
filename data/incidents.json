@@ -1,6 +1,24 @@
 {
- "lastRun": 1797207496751,
+ "lastRun": 1797214229801,
  "incidents": [
+  {
+   "id": "2026-12-13-interfaith-community-services",
+   "title": "Shard lists Interfaith Community Services",
+   "target": "Interfaith Community Services",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797197195717,
+   "summary": "Listed by Shard on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/SW50ZXJmYWl0aCBDb21tdW5pdHkgU2VydmljZXNAU2hhcmQ=",
+   "added": 1797214229801,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-13-meca-therapies",
    "title": "Incransom lists MECA Therapies",
@@ -12509,24 +12527,6 @@
    "source": "The Record",
    "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM",
    "added": 1796127208171,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-11-30-hirschler-fleischer",
-   "title": "SilentRansomGroup lists Hirschler Fleischer",
-   "target": "Hirschler Fleischer",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Germany",
-   "place": "",
-   "lat": 51.1,
-   "lon": 10.4,
-   "ts": 1796081455668,
-   "summary": "Listed by SilentRansomGroup on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/SGlyc2NobGVyIEZsZWlzY2hlckBTaWxlbnRSYW5zb21Hcm91cA==",
-   "added": 1796101384710,
    "auto": true,
    "timeKnown": true
   }
