@@ -1,6 +1,24 @@
 {
- "lastRun": 1797220804783,
+ "lastRun": 1797227403655,
  "incidents": [
+  {
+   "id": "2026-12-14-atlantique-caisses-syst-mes-acs",
+   "title": "Alduin lists Atlantique Caisses Systèmes (ACS)",
+   "target": "Atlantique Caisses Systèmes (ACS)",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "France",
+   "place": "",
+   "lat": 46.6,
+   "lon": 2.3,
+   "ts": 1797211207719,
+   "summary": "Listed by Alduin on its leak site (sector: Financial Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/QXRsYW50aXF1ZSBDYWlzc2VzIFN5c3TDqG1lcyAoQUNTKUBBbGR1aW4=",
+   "added": 1797227403655,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-13-midea",
    "title": "Whitearmor lists Midea",
@@ -12508,24 +12526,6 @@
    "summary": "Listed by Kotik on its leak site (sector: Technology). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/c29jc3dpcmVsZXNzLmNvbUBLb3Rpaw==",
-   "added": 1796119348077,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-01-thewoundpros-com",
-   "title": "Kotik lists thewoundpros.com",
-   "target": "thewoundpros.com",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796096477884,
-   "summary": "Listed by Kotik on its leak site (sector: Healthcare). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/dGhld291bmRwcm9zLmNvbUBLb3Rpaw==",
    "added": 1796119348077,
    "auto": true,
    "timeKnown": true
