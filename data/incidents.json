@@ -1,5 +1,5 @@
 {
- "lastRun": 1797361055706,
+ "lastRun": 1797365960550,
  "incidents": [
   {
    "id": "2026-12-15-metlife-confirms-cyberattack-tha-57072",
@@ -16,6 +16,24 @@
    "source": "The Record",
    "url": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
    "added": 1797361055706,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-15-abb-interieurs",
+   "title": "Rhysida lists ABB interieurs",
+   "target": "ABB interieurs",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "France",
+   "place": "",
+   "lat": 46.6,
+   "lon": 2.3,
+   "ts": 1797347415678,
+   "summary": "Listed by Rhysida on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/QUJCIGludGVyaWV1cnNAcmh5c2lkYQ==",
+   "added": 1797365960550,
    "auto": true,
    "timeKnown": true
   },
@@ -12513,24 +12531,6 @@
    "summary": "Listed by Vortex on its leak site (sector: Healthcare). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/TWlNZWR4QFZvcnRleA==",
-   "added": 1796186921524,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-02-shook-hardy-bacon",
-   "title": "SilentRansomGroup lists Shook, Hardy & Bacon",
-   "target": "Shook, Hardy & Bacon",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796170622446,
-   "summary": "Listed by SilentRansomGroup on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/U2hvb2ssIEhhcmR5ICYgQmFjb25AU2lsZW50UmFuc29tR3JvdXA=",
    "added": 1796186921524,
    "auto": true,
    "timeKnown": true
