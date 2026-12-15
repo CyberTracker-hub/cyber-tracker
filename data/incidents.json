@@ -1,5 +1,5 @@
 {
- "lastRun": 1797345502609,
+ "lastRun": 1797351579908,
  "incidents": [
   {
    "id": "2026-12-15-cyberattack-leaves-shelves-empty-7b41a",
@@ -16,6 +16,24 @@
    "source": "SecurityWeek",
    "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
    "added": 1797345502609,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-15-mineracao-santa-edwiges-extracao-e-brita",
+   "title": "Medusalocker lists Mineracao Santa Edwiges Extracao E Britamento Ltda",
+   "target": "Mineracao Santa Edwiges Extracao E Britamento Ltda",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Brazil",
+   "place": "",
+   "lat": -14.2,
+   "lon": -51.9,
+   "ts": 1797336565516,
+   "summary": "Listed by Medusalocker on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/TWluZXJhY2FvIFNhbnRhIEVkd2lnZXMgRXh0cmFjYW8gRSBCcml0YW1lbnRvIEx0ZGFAbWVkdXNhbG9ja2Vy",
+   "added": 1797351579908,
    "auto": true,
    "timeKnown": true
   },
@@ -12513,24 +12531,6 @@
    "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzEyQE4wbg==",
-   "added": 1796186921524,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-02-company-311",
-   "title": "N0n lists Company #311",
-   "target": "Company #311",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796169999754,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzExQE4wbg==",
    "added": 1796186921524,
    "auto": true,
    "timeKnown": true
