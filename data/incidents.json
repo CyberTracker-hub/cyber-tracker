@@ -1,6 +1,24 @@
 {
- "lastRun": 1797318945816,
+ "lastRun": 1797326727780,
  "incidents": [
+  {
+   "id": "2026-12-15-tidobling-i-meldinger-om-dataang-4e4fc",
+   "title": "Tidobling i meldinger om dataangrep",
+   "target": "",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Norway",
+   "place": "",
+   "lat": 61.0,
+   "lon": 8.5,
+   "ts": 1797323542000,
+   "summary": "Reported by Digi.no. Open the report for details.",
+   "source": "Digi.no",
+   "url": "https://www.digi.no/sikkerhet/datatilsynet-advarer-tidobling-i-meldinger-om-dataangrep/7194725",
+   "added": 1797326727780,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-14-360-behavioral-health",
    "title": "Sub-Rosa lists 360 Behavioral Health",
@@ -12510,24 +12528,6 @@
    "url": "https://www.moz.de/lokales/eberswalde/sicherheitspanne-in-eberswalde-hacker-greifen-interne-server-der-hochschule-an-79807381.html",
    "added": 1796384191544,
    "auto": true
-  },
-  {
-   "id": "2026-12-01-company-300",
-   "title": "N0n lists Company #300",
-   "target": "Company #300",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796169562867,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzAwQE4wbg==",
-   "added": 1796186921524,
-   "auto": true,
-   "timeKnown": true
   }
  ]
 }
