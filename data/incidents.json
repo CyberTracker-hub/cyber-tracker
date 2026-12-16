@@ -1,6 +1,24 @@
 {
- "lastRun": 1797452425298,
+ "lastRun": 1797454761248,
  "incidents": [
+  {
+   "id": "2026-12-16-australia-grapples-with-dozens-o-341b9",
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "target": "",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Australia",
+   "place": "",
+   "lat": -25.3,
+   "lon": 133.8,
+   "ts": 1797453780000,
+   "summary": "Reported by The Record. Open the report for details.",
+   "source": "The Record",
+   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+   "added": 1797454761248,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-16-czech-pm-blames-years-of-securit-077d4",
    "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
@@ -12501,24 +12519,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/SEVTUVVBTkRPUkBTb3VsR3JvdXA=",
    "added": 1796325936045,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-03-uk-moves-forward-on-ransomware-b-381ee",
-   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
-   "target": "",
-   "type": "ransomware",
-   "status": "confirmed",
-   "country": "United Kingdom",
-   "place": "",
-   "lat": 54.0,
-   "lon": -2.0,
-   "ts": 1796304600000,
-   "summary": "Reported by The Record. Open the report for details.",
-   "source": "The Record",
-   "url": "https://therecord.media/ransomware-united-kingdom-ban",
-   "added": 1796311957224,
    "auto": true,
    "timeKnown": true
   }
