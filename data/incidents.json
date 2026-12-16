@@ -1,5 +1,5 @@
 {
- "lastRun": 1797423442512,
+ "lastRun": 1797427286739,
  "incidents": [
   {
    "id": "2026-12-16-allstate-blames-service-disrupti-a8fd1",
@@ -1792,6 +1792,24 @@
    "source": "Help Net Security",
    "url": "https://www.helpnetsecurity.com/2026/12/14/deloitte-breach-exposes-employees-bank-account-numbers-compensation-details/",
    "added": 1797257887591,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-14-monash-ivf-patient-data-publishe-6cdf4",
+   "title": "Monash IVF Patient Data Published Online Following Cyber-Attack",
+   "target": "",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Australia",
+   "place": "",
+   "lat": -25.3,
+   "lon": 133.8,
+   "ts": 1797255900000,
+   "summary": "Reported by Infosecurity Magazine. Open the report for details.",
+   "source": "Infosecurity Magazine",
+   "url": "https://www.infosecurity-magazine.com/news/monash-ivf-data-published/",
+   "added": 1797427286739,
    "auto": true,
    "timeKnown": true
   },
@@ -12504,24 +12522,6 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
    "added": 1796303093359,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-03-j-cast-inc",
-   "title": "Qilin lists J-CAST Inc",
-   "target": "J-CAST Inc",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Japan",
-   "place": "",
-   "lat": 36.2,
-   "lon": 138.3,
-   "ts": 1796292326180,
-   "summary": "Listed by Qilin on its leak site (sector: Technology). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Si1DQVNUIEluY0BxaWxpbg==",
-   "added": 1796311957224,
    "auto": true,
    "timeKnown": true
   }
