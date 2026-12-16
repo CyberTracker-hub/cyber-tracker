@@ -1,6 +1,24 @@
 {
- "lastRun": 1797395355722,
+ "lastRun": 1797398150329,
  "incidents": [
+  {
+   "id": "2026-12-16-grupo-prilux",
+   "title": "Aoqin lists Grupo Prilux",
+   "target": "Grupo Prilux",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Spain",
+   "place": "",
+   "lat": 40.4,
+   "lon": -3.7,
+   "ts": 1797380441198,
+   "summary": "Listed by Aoqin on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/R3J1cG8gUHJpbHV4QEFvcWlu",
+   "added": 1797398150329,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-15-avionics-test-analysis-corporation",
    "title": "Incransom lists Avionics Test & Analysis Corporation",
@@ -12514,24 +12532,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/TWNMYW5lQFdoaXRlYXJtb3I=",
    "added": 1796250578542,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-02-power-utsatt-for-dataangrep-kund-b2e42",
-   "title": "Power utsatt for dataangrep – kundeopplysninger på avveie",
-   "target": "",
-   "type": "breach",
-   "status": "confirmed",
-   "country": "Norway",
-   "place": "",
-   "lat": 61.0,
-   "lon": 8.5,
-   "ts": 1796228682000,
-   "summary": "Reported by VG. Open the report for details.",
-   "source": "VG",
-   "url": "https://www.vg.no/nyheter/i/Ebpzy3/power-utsatt-for-dataangrep-kundeopplysninger-paa-avveie?utm_medium=rss",
-   "added": 1796229287103,
    "auto": true,
    "timeKnown": true
   }
