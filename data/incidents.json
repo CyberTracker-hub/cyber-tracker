@@ -1,5 +1,5 @@
 {
- "lastRun": 1797444615015,
+ "lastRun": 1797447779848,
  "incidents": [
   {
    "id": "2026-12-16-czech-pm-blames-years-of-securit-077d4",
@@ -16,6 +16,24 @@
    "source": "The Record",
    "url": "https://therecord.media/czech-republic-cyberattack-babis",
    "added": 1797433595701,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-16-waverly-health-center",
+   "title": "RunSomeWares lists Waverly Health Center",
+   "target": "Waverly Health Center",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797431162952,
+   "summary": "Listed by RunSomeWares on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/V2F2ZXJseSBIZWFsdGggQ2VudGVyQFJ1blNvbWVXYXJlcw==",
+   "added": 1797447779848,
    "auto": true,
    "timeKnown": true
   },
@@ -12501,24 +12519,6 @@
    "source": "The Record",
    "url": "https://therecord.media/ransomware-united-kingdom-ban",
    "added": 1796311957224,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-03-the-native-project",
-   "title": "Booba Project lists The NATIVE Project",
-   "target": "The NATIVE Project",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796304184547,
-   "summary": "Listed by Booba Project on its leak site (sector: Other). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VGhlIE5BVElWRSBQcm9qZWN0QEJvb2JhIFByb2plY3Q=",
-   "added": 1796319369061,
    "auto": true,
    "timeKnown": true
   }
