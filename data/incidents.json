@@ -1,6 +1,24 @@
 {
- "lastRun": 1797411358595,
+ "lastRun": 1797414761198,
  "incidents": [
+  {
+   "id": "2026-12-16-allstate-blames-service-disrupti-a8fd1",
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "target": "",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797413640000,
+   "summary": "Reported by BleepingComputer. Open the report for details.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "added": 1797414761198,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-16-lincoln-gustafson-cercos",
    "title": "Wallstreet lists Lincoln Gustafson & Cercos",
@@ -1008,6 +1026,23 @@
    "added": 1797333025597,
    "auto": true,
    "timeKnown": true
+  },
+  {
+   "id": "2026-12-15-neukirchener-erziehungsverein",
+   "title": "Cyberangriff in Neukirchen-Vluyn trifft Erziehungsverein",
+   "target": "Neukirchener Erziehungsverein",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Germany",
+   "place": "",
+   "lat": 51.1,
+   "lon": 10.4,
+   "ts": 1797292800000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "radiokw.de",
+   "url": "https://www.radiokw.de/artikel/cyberangriff-in-neukirchen-vluyn-trifft-erziehungsverein-2833673",
+   "added": 1797414761198,
+   "auto": true
   },
   {
    "id": "2026-12-14-360-behavioral-health",
@@ -12496,42 +12531,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Ri4gSG9mZm1hbm4tTGEgUm9jaGUgQUdASW5jZXB0aW9u",
    "added": 1796276372517,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-02-r-m-appraisal-reports-slit",
-   "title": "Qilin lists R & M Appraisal Reports slit",
-   "target": "R & M Appraisal Reports slit",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796243737674,
-   "summary": "Listed by Qilin on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/UiAmIE0gQXBwcmFpc2FsIFJlcG9ydHMgc2xpdEBxaWxpbg==",
-   "added": 1796267313409,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-02-toschi-sidran-collins-doyle",
-   "title": "Qilin lists Toschi Sidran Collins & Doyle",
-   "target": "Toschi Sidran Collins & Doyle",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796236344349,
-   "summary": "Listed by Qilin on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VG9zY2hpIFNpZHJhbiBDb2xsaW5zICYgRG95bGVAcWlsaW4=",
-   "added": 1796257902084,
    "auto": true,
    "timeKnown": true
   }
