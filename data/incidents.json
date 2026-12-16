@@ -1,6 +1,24 @@
 {
- "lastRun": 1797387142440,
+ "lastRun": 1797389895745,
  "incidents": [
+  {
+   "id": "2026-12-15-avionics-test-analysis-corporation",
+   "title": "Incransom lists Avionics Test & Analysis Corporation",
+   "target": "Avionics Test & Analysis Corporation",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797374746048,
+   "summary": "Listed by Incransom on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ==",
+   "added": 1797389895745,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-15-megapalacehotel-com",
    "title": "Gorgona lists megapalacehotel.com",
@@ -12514,24 +12532,6 @@
    "source": "VG",
    "url": "https://www.vg.no/nyheter/i/Ebpzy3/power-utsatt-for-dataangrep-kundeopplysninger-paa-avveie?utm_medium=rss",
    "added": 1796229287103,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-02-toronto-metropolitan-university",
-   "title": "Aoqin lists Toronto Metropolitan University",
-   "target": "Toronto Metropolitan University",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Canada",
-   "place": "",
-   "lat": 56.1,
-   "lon": -106.3,
-   "ts": 1796228440616,
-   "summary": "Listed by Aoqin on its leak site (sector: Education). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VG9yb250byBNZXRyb3BvbGl0YW4gVW5pdmVyc2l0eUBBb3Fpbg==",
-   "added": 1796243865665,
    "auto": true,
    "timeKnown": true
   }
