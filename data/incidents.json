@@ -1,5 +1,5 @@
 {
- "lastRun": 1797414761198,
+ "lastRun": 1797418222463,
  "incidents": [
   {
    "id": "2026-12-16-allstate-blames-service-disrupti-a8fd1",
@@ -1045,6 +1045,23 @@
    "auto": true
   },
   {
+   "id": "2026-12-15-nuek",
+   "title": "Nuek (Minsait) sufre un ciberataque en su plataforma de pagos que afecta a \"varios\" de sus clientes",
+   "target": "Nuek",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Spain",
+   "place": "",
+   "lat": 40.4,
+   "lon": -3.7,
+   "ts": 1797292800000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "europapress.es",
+   "url": "https://www.europapress.es/economia/noticia-nuek-minsait-sufre-ciberataque-plataforma-pagos-afecta-varios-clientes-20261215112654.html",
+   "added": 1797418222463,
+   "auto": true
+  },
+  {
    "id": "2026-12-14-360-behavioral-health",
    "title": "Sub-Rosa lists 360 Behavioral Health",
    "target": "360 Behavioral Health",
@@ -1961,6 +1978,23 @@
    "added": 1797227403655,
    "auto": true,
    "timeKnown": true
+  },
+  {
+   "id": "2026-12-14-swica",
+   "title": "Swica colpita da un attacco informatico",
+   "target": "Swica",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Switzerland",
+   "place": "",
+   "lat": 46.8,
+   "lon": 8.2,
+   "ts": 1797206400000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "tio.ch",
+   "url": "https://www.tio.ch/svizzera/economia/1968533/assicurati-attacco-swica-dati-informazioni",
+   "added": 1797418222463,
+   "auto": true
   },
   {
    "id": "2026-12-13-midea",
@@ -12494,42 +12528,6 @@
    "summary": "Listed by Inception on its leak site (sector: Hospitality). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/VmFpbCBSZXNvcnRzLCBJbmMuQEluY2VwdGlvbg==",
-   "added": 1796276372517,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-02-texas-roadhouse",
-   "title": "Inception lists Texas Roadhouse",
-   "target": "Texas Roadhouse",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796255528491,
-   "summary": "Listed by Inception on its leak site (sector: Hospitality). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VGV4YXMgUm9hZGhvdXNlQEluY2VwdGlvbg==",
-   "added": 1796276372517,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-02-f-hoffmann-la-roche-ag",
-   "title": "Inception lists F. Hoffmann-La Roche AG",
-   "target": "F. Hoffmann-La Roche AG",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Switzerland",
-   "place": "",
-   "lat": 46.8,
-   "lon": 8.2,
-   "ts": 1796255508547,
-   "summary": "Listed by Inception on its leak site (sector: Healthcare). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Ri4gSG9mZm1hbm4tTGEgUm9jaGUgQUdASW5jZXB0aW9u",
    "added": 1796276372517,
    "auto": true,
    "timeKnown": true
