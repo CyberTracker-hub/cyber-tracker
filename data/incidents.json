@@ -1,5 +1,5 @@
 {
- "lastRun": 1797433595701,
+ "lastRun": 1797437927208,
  "incidents": [
   {
    "id": "2026-12-16-czech-pm-blames-years-of-securit-077d4",
@@ -34,6 +34,24 @@
    "source": "The Record",
    "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
    "added": 1797430489285,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-16-uwharrie-capital",
+   "title": "Qilin lists Uwharrie Capital",
+   "target": "Uwharrie Capital",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797422111017,
+   "summary": "Listed by Qilin on its leak site (sector: Financial Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/VXdoYXJyaWUgQ2FwaXRhbEBxaWxpbg==",
+   "added": 1797437927208,
    "auto": true,
    "timeKnown": true
   },
@@ -12500,24 +12518,6 @@
    "summary": "Listed by Booba Project on its leak site (sector: Healthcare). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q3VydGlzIE9wdG9tZXRyeSBDbGluaWNAQm9vYmEgUHJvamVjdA==",
-   "added": 1796319369061,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-03-commercial-mechanical-inc",
-   "title": "Booba Project lists Commercial Mechanical Inc.",
-   "target": "Commercial Mechanical Inc.",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796304057995,
-   "summary": "Listed by Booba Project on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tbWVyY2lhbCBNZWNoYW5pY2FsIEluYy5AQm9vYmEgUHJvamVjdA==",
    "added": 1796319369061,
    "auto": true,
    "timeKnown": true
