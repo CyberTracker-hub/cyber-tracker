@@ -1,5 +1,5 @@
 {
- "lastRun": 1797502713311,
+ "lastRun": 1797505182194,
  "incidents": [
   {
    "id": "2026-12-17-hackers-breach-u-s-justice-depar-13cb8",
@@ -16,6 +16,24 @@
    "source": "The Hacker News",
    "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
    "added": 1797496476715,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-17-rt-pitanie-ru",
+   "title": "Gorgona lists rt-pitanie.ru",
+   "target": "rt-pitanie.ru",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Russia",
+   "place": "",
+   "lat": 61.5,
+   "lon": 95.0,
+   "ts": 1797488576070,
+   "summary": "Listed by Gorgona on its leak site (sector: Agriculture and Food Production). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/cnQtcGl0YW5pZS5ydUBHb3Jnb25h",
+   "added": 1797505182194,
    "auto": true,
    "timeKnown": true
   },
@@ -12503,24 +12521,6 @@
    "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUzQE4wbg==",
-   "added": 1796426967695,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-04-company-352",
-   "title": "N0n lists Company #352",
-   "target": "Company #352",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United Kingdom",
-   "place": "",
-   "lat": 54.0,
-   "lon": -2.0,
-   "ts": 1796411213819,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUyQE4wbg==",
    "added": 1796426967695,
    "auto": true,
    "timeKnown": true
