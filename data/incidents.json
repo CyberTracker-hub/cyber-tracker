@@ -1,5 +1,5 @@
 {
- "lastRun": 1797510131243,
+ "lastRun": 1797513927980,
  "incidents": [
   {
    "id": "2026-12-17-hackers-breach-u-s-justice-depar-13cb8",
@@ -2430,6 +2430,23 @@
    "auto": true
   },
   {
+   "id": "2026-12-16-psg-financial-services",
+   "title": "PSG latest to report cyber attack",
+   "target": "PSG Financial Services",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "South Africa",
+   "place": "",
+   "lat": -30.6,
+   "lon": 22.9,
+   "ts": 1797379200000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "enca.com",
+   "url": "https://www.enca.com/business/psg-latest-report-cyber-attack",
+   "added": 1797513927980,
+   "auto": true
+  },
+  {
    "id": "2026-12-15-avionics-test-analysis-corporation",
    "title": "Incransom lists Avionics Test & Analysis Corporation",
    "target": "Avionics Test & Analysis Corporation",
@@ -3480,6 +3497,23 @@
    "source": "watson.ch",
    "url": "https://www.watson.ch/digital/datenschutz/191617342-titlisbahnen-von-cybervorfall-betroffen-online-ticketverkauf-offline",
    "added": 1797510131243,
+   "auto": true
+  },
+  {
+   "id": "2026-12-15-asni-res-sur-seine",
+   "title": "Asnières-sur-Seine : la mairie coupe son site internet après une cyberattaque",
+   "target": "Asnières-sur-Seine",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "France",
+   "place": "",
+   "lat": 46.6,
+   "lon": 2.3,
+   "ts": 1797292800000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "cyberattaque.org",
+   "url": "https://www.cyberattaque.org/asnieres-sur-seine-la-mairie-coupe-son-site-internet-apres-une-cyberattaque/",
+   "added": 1797513927980,
    "auto": true
   },
   {
@@ -4586,6 +4620,23 @@
    "source": "australianaviation.com.au",
    "url": "https://australianaviation.com.au/2026/12/alliance-airlines-staff-and-commercial-data-stolen-in-cyber-attack/",
    "added": 1797510131243,
+   "auto": true
+  },
+  {
+   "id": "2026-12-14-cds-superstore-the-range-wilko-homebase",
+   "title": "Three huge retailers hit by cyber attack - 'card details may have been accessed'",
+   "target": "CDS Superstore (The Range, Wilko, Homebase)",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "United Kingdom",
+   "place": "",
+   "lat": 54.0,
+   "lon": -2.0,
+   "ts": 1797206400000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "express.co.uk",
+   "url": "https://www.express.co.uk/finance/personalfinance/2274596/the-range-wilko-homebase-cyber-attack",
+   "added": 1797513927980,
    "auto": true
   },
   {
@@ -12463,60 +12514,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/SmFzcGVyIENvdW50eSBSZW1jQHBsYXk=",
    "added": 1796430707858,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-04-the-best-3c",
-   "title": "Thegentlemen lists The Best 3C",
-   "target": "The Best 3C",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Portugal",
-   "place": "",
-   "lat": 39.4,
-   "lon": -8.2,
-   "ts": 1796412312652,
-   "summary": "Listed by Thegentlemen on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu",
-   "added": 1796426967695,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-04-banco-de-san-juan",
-   "title": "Thegentlemen lists Banco de San Juan",
-   "target": "Banco de San Juan",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Argentina",
-   "place": "",
-   "lat": -38.4,
-   "lon": -63.6,
-   "ts": 1796412271056,
-   "summary": "Listed by Thegentlemen on its leak site (sector: Financial Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/QmFuY28gZGUgU2FuIEp1YW5AdGhlZ2VudGxlbWVu",
-   "added": 1796426967695,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-04-jure-law-firm",
-   "title": "Thegentlemen lists Jure Law Firm",
-   "target": "Jure Law Firm",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Greece",
-   "place": "",
-   "lat": 39.1,
-   "lon": 21.8,
-   "ts": 1796412250192,
-   "summary": "Listed by Thegentlemen on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/SnVyZSBMYXcgRmlybUB0aGVnZW50bGVtZW4=",
-   "added": 1796426967695,
    "auto": true,
    "timeKnown": true
   }
