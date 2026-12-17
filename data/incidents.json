@@ -1,5 +1,5 @@
 {
- "lastRun": 1797532988693,
+ "lastRun": 1797535714497,
  "incidents": [
   {
    "id": "2026-12-17-canada-s-alberta-province-says-c-1fb00",
@@ -34,6 +34,24 @@
    "source": "VG",
    "url": "https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex?utm_medium=rss",
    "added": 1797528037860,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-17-signal-craft-technologies",
+   "title": "Qilin lists Signal Craft Technologies",
+   "target": "Signal Craft Technologies",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797520550034,
+   "summary": "Listed by Qilin on its leak site (sector: Technology). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/U2lnbmFsIENyYWZ0IFRlY2hub2xvZ2llc0BxaWxpbg==",
+   "added": 1797535714497,
    "auto": true,
    "timeKnown": true
   },
@@ -12498,24 +12516,6 @@
    "summary": "Listed by Qilin on its leak site (sector: Hospitality). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/U3VubGFuZCBSViBSZXNvcnRzQHFpbGlu",
-   "added": 1796567644702,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-06-duckor-metzger-wynne",
-   "title": "Qilin lists Duckor Metzger & Wynne",
-   "target": "Duckor Metzger & Wynne",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United Kingdom",
-   "place": "",
-   "lat": 54.0,
-   "lon": -2.0,
-   "ts": 1796551907514,
-   "summary": "Listed by Qilin on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/RHVja29yIE1ldHpnZXIgJiBXeW5uZUBxaWxpbg==",
    "added": 1796567644702,
    "auto": true,
    "timeKnown": true
