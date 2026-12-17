@@ -1,5 +1,5 @@
 {
- "lastRun": 1797537914262,
+ "lastRun": 1797540147134,
  "incidents": [
   {
    "id": "2026-12-17-canada-s-alberta-province-says-c-1fb00",
@@ -34,6 +34,24 @@
    "source": "VG",
    "url": "https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex?utm_medium=rss",
    "added": 1797528037860,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-17-pwx-solutions",
+   "title": "Morpheus lists PWX Solutions",
+   "target": "PWX Solutions",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797524289701,
+   "summary": "Listed by Morpheus on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/UFdYIFNvbHV0aW9uc0Btb3JwaGV1cw==",
+   "added": 1797540147134,
    "auto": true,
    "timeKnown": true
   },
@@ -12498,24 +12516,6 @@
    "summary": "Listed by Qilin on its leak site (sector: Professional Services). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/R3JlYmluZyBMYXdAcWlsaW4=",
-   "added": 1796567644702,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-06-antonyan-miranda",
-   "title": "Qilin lists Antonyan Miranda",
-   "target": "Antonyan Miranda",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Argentina",
-   "place": "",
-   "lat": -38.4,
-   "lon": -63.6,
-   "ts": 1796552012200,
-   "summary": "Listed by Qilin on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/QW50b255YW4gTWlyYW5kYUBxaWxpbg==",
    "added": 1796567644702,
    "auto": true,
    "timeKnown": true
