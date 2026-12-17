@@ -1,5 +1,5 @@
 {
- "lastRun": 1797488979938,
+ "lastRun": 1797493112894,
  "incidents": [
   {
    "id": "2026-12-17-you-may-be-paying-for-a-small-bu-470b0",
@@ -16,6 +16,24 @@
    "source": "Help Net Security",
    "url": "https://www.helpnetsecurity.com/2026/12/17/itrc-small-business-cyberattacks/",
    "added": 1797483856295,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-17-grifols",
+   "title": "Vortex lists Grifols",
+   "target": "Grifols",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Spain",
+   "place": "",
+   "lat": 40.4,
+   "lon": -3.7,
+   "ts": 1797474483329,
+   "summary": "Listed by Vortex on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/R3JpZm9sc0BWb3J0ZXg=",
+   "added": 1797493112894,
    "auto": true,
    "timeKnown": true
   },
@@ -12503,24 +12521,6 @@
    "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUxQE4wbg==",
-   "added": 1796426967695,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-04-company-350",
-   "title": "N0n lists Company #350",
-   "target": "Company #350",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United Kingdom",
-   "place": "",
-   "lat": 54.0,
-   "lon": -2.0,
-   "ts": 1796411139601,
-   "summary": "Listed by N0n on its leak site. Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUwQE4wbg==",
    "added": 1796426967695,
    "auto": true,
    "timeKnown": true
