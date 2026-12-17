@@ -1,6 +1,24 @@
 {
- "lastRun": 1797545259847,
+ "lastRun": 1797549392921,
  "incidents": [
+  {
+   "id": "2026-12-17-goods-and-services-network-gstn",
+   "title": "Medusalocker lists Goods And Services Network Gstn",
+   "target": "Goods And Services Network Gstn",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "India",
+   "place": "",
+   "lat": 20.6,
+   "lon": 79.0,
+   "ts": 1797533325736,
+   "summary": "Listed by Medusalocker on its leak site (sector: Other). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/R29vZHMgQW5kIFNlcnZpY2VzIE5ldHdvcmsgR3N0bkBtZWR1c2Fsb2NrZXI=",
+   "added": 1797549392921,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-17-canada-s-alberta-province-says-c-1fb00",
    "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
@@ -12498,24 +12516,6 @@
    "summary": "Listed by 2027 Dataleaks on its leak site (sector: Professional Services). Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/Q29ubmVjdGl2ZS5jYUAyMDI3IERhdGFsZWFrcw==",
-   "added": 1796584845822,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-06-berry-smith",
-   "title": "2027 Dataleaks lists Berry Smith",
-   "target": "Berry Smith",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United Kingdom",
-   "place": "",
-   "lat": 54.0,
-   "lon": -2.0,
-   "ts": 1796569071183,
-   "summary": "Listed by 2027 Dataleaks on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/QmVycnkgU21pdGhAMjAyNyBEYXRhbGVha3M=",
    "added": 1796584845822,
    "auto": true,
    "timeKnown": true
