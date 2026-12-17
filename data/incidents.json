@@ -1,5 +1,5 @@
 {
- "lastRun": 1797520724391,
+ "lastRun": 1797523087762,
  "incidents": [
   {
    "id": "2026-12-17-italian-luxury-fashion-houses-in-83d6f",
@@ -16,6 +16,24 @@
    "source": "The Record",
    "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks",
    "added": 1797517332482,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-17-americana-kfc",
+   "title": "TakeOver lists Americana (KFC)",
+   "target": "Americana (KFC)",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United Arab Emirates",
+   "place": "",
+   "lat": 23.4,
+   "lon": 53.8,
+   "ts": 1797506465779,
+   "summary": "Listed by TakeOver on its leak site (sector: Retail & E-Commerce). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy",
+   "added": 1797523087762,
    "auto": true,
    "timeKnown": true
   },
@@ -232,6 +250,23 @@
    "source": "ctvnews.ca",
    "url": "https://www.ctvnews.ca/edmonton/video/2026/12/17/alberta-responding-to-cyber-attack-that-exposed-residents-information/",
    "added": 1797520724391,
+   "auto": true
+  },
+  {
+   "id": "2026-12-17-orlen",
+   "title": "Polish energy giant Orlen hit by major cyberattack ‘from the east’",
+   "target": "Orlen",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "Poland",
+   "place": "",
+   "lat": 52.0,
+   "lon": 19.1,
+   "ts": 1797465600000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "tvpworld.com",
+   "url": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack",
+   "added": 1797523087762,
    "auto": true
   },
   {
@@ -12475,42 +12510,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/TkNNIEVuZ2luZWVyaW5nQHFpbGlu",
    "added": 1796490648520,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-05-turkish-airlines-business-class-services",
-   "title": "SoulGroup lists Turkish Airlines Business Class Services",
-   "target": "Turkish Airlines Business Class Services",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "Turkey",
-   "place": "",
-   "lat": 39.0,
-   "lon": 35.2,
-   "ts": 1796444828151,
-   "summary": "Listed by SoulGroup on its leak site (sector: Transportation). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VHVya2lzaCBBaXJsaW5lcyBCdXNpbmVzcyBDbGFzcyBTZXJ2aWNlc0BTb3VsR3JvdXA=",
-   "added": 1796462891052,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-05-ochsner-health",
-   "title": "Redwire lists Ochsner Health",
-   "target": "Ochsner Health",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796444721503,
-   "summary": "Listed by Redwire on its leak site (sector: Healthcare). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/T2Noc25lciBIZWFsdGhAUmVkd2lyZQ==",
-   "added": 1796570556006,
    "auto": true,
    "timeKnown": true
   }
