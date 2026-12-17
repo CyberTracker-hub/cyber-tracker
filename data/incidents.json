@@ -1,5 +1,5 @@
 {
- "lastRun": 1797535714497,
+ "lastRun": 1797537914262,
  "incidents": [
   {
    "id": "2026-12-17-canada-s-alberta-province-says-c-1fb00",
@@ -34,6 +34,24 @@
    "source": "VG",
    "url": "https://www.vg.no/nyheter/i/53nLdE/kundedata-paa-avveie-etter-angrep-mot-tripletex?utm_medium=rss",
    "added": 1797528037860,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-17-prima-assicurazioni",
+   "title": "N0n lists Prima Assicurazioni",
+   "target": "Prima Assicurazioni",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Italy",
+   "place": "",
+   "lat": 42.8,
+   "lon": 12.6,
+   "ts": 1797522971478,
+   "summary": "Listed by N0n on its leak site (sector: Financial Services). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/UHJpbWEgQXNzaWN1cmF6aW9uaUBOMG4=",
+   "added": 1797537914262,
    "auto": true,
    "timeKnown": true
   },
@@ -12498,24 +12516,6 @@
    "summary": "Listed by Qilin on its leak site. Not confirmed by the organisation.",
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/QW50b255YW4gTWlyYW5kYUBxaWxpbg==",
-   "added": 1796567644702,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-06-sunland-rv-resorts",
-   "title": "Qilin lists Sunland RV Resorts",
-   "target": "Sunland RV Resorts",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796551959667,
-   "summary": "Listed by Qilin on its leak site (sector: Hospitality). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/U3VubGFuZCBSViBSZXNvcnRzQHFpbGlu",
    "added": 1796567644702,
    "auto": true,
    "timeKnown": true
