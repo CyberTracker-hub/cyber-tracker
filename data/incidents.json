@@ -1,5 +1,5 @@
 {
- "lastRun": 1797517332482,
+ "lastRun": 1797520724391,
  "incidents": [
   {
    "id": "2026-12-17-italian-luxury-fashion-houses-in-83d6f",
@@ -216,6 +216,23 @@
    "added": 1797483856295,
    "auto": true,
    "timeKnown": true
+  },
+  {
+   "id": "2026-12-17-province-de-l-alberta",
+   "title": "Alberta responding to cyber attack that exposed residents' information",
+   "target": "Province de l'Alberta",
+   "type": "breach",
+   "status": "confirmed",
+   "country": "Canada",
+   "place": "",
+   "lat": 56.1,
+   "lon": -106.3,
+   "ts": 1797465600000,
+   "summary": "Reported in the press as a cyberattack. Open the report for details.",
+   "source": "ctvnews.ca",
+   "url": "https://www.ctvnews.ca/edmonton/video/2026/12/17/alberta-responding-to-cyber-attack-that-exposed-residents-information/",
+   "added": 1797520724391,
+   "auto": true
   },
   {
    "id": "2026-12-16-kmkconsultinginc-com",
@@ -12494,24 +12511,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/T2Noc25lciBIZWFsdGhAUmVkd2lyZQ==",
    "added": 1796570556006,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-05-graphic-packaging-international",
-   "title": "Takahashi lists Graphic Packaging International",
-   "target": "Graphic Packaging International",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796442207351,
-   "summary": "Listed by Takahashi on its leak site (sector: Manufacturing). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk=",
-   "added": 1796459251817,
    "auto": true,
    "timeKnown": true
   }
