@@ -1,5 +1,5 @@
 {
- "lastRun": 1797540147134,
+ "lastRun": 1797542539990,
  "incidents": [
   {
    "id": "2026-12-17-canada-s-alberta-province-says-c-1fb00",
@@ -16,6 +16,24 @@
    "source": "The Record",
    "url": "https://therecord.media/canada-alberta-cyberattack-data",
    "added": 1797530118909,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-17-gateway-medical-associates",
+   "title": "Booba Project lists Gateway Medical Associates",
+   "target": "Gateway Medical Associates",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1797526246770,
+   "summary": "Listed by Booba Project on its leak site (sector: Healthcare). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/R2F0ZXdheSBNZWRpY2FsIEFzc29jaWF0ZXNAQm9vYmEgUHJvamVjdA==",
+   "added": 1797542539990,
    "auto": true,
    "timeKnown": true
   },
@@ -12499,24 +12517,6 @@
    "source": "Ransomware.live",
    "url": "https://www.ransomware.live/id/TEBpbmNyYW5zb20=",
    "added": 1796577761573,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-06-grebing-law",
-   "title": "Qilin lists Grebing Law",
-   "target": "Grebing Law",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796552064510,
-   "summary": "Listed by Qilin on its leak site (sector: Professional Services). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/R3JlYmluZyBMYXdAcWlsaW4=",
-   "added": 1796567644702,
    "auto": true,
    "timeKnown": true
   }
