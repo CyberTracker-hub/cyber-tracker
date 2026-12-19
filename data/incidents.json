@@ -1,5 +1,5 @@
 {
- "lastRun": 1797701667292,
+ "lastRun": 1797712163986,
  "incidents": [
   {
    "id": "2026-12-19-konami-breach-impacts-up-to-2-24-dd53c",
@@ -16,6 +16,24 @@
    "source": "BleepingComputer",
    "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
    "added": 1797701667292,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-19-cens",
+   "title": "Ven0M lists Cens",
+   "target": "Cens",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Switzerland",
+   "place": "",
+   "lat": 46.8,
+   "lon": 8.2,
+   "ts": 1797693233268,
+   "summary": "Listed by Ven0M on its leak site. Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ==",
+   "added": 1797712163986,
    "auto": true,
    "timeKnown": true
   },
@@ -12504,23 +12522,6 @@
    "source": "bremgarterbezirksanzeiger.ch",
    "url": "https://bremgarterbezirksanzeiger.ch/cyberangriff-auf-die-kirchgemeinde",
    "added": 1796733745202,
-   "auto": true
-  },
-  {
-   "id": "2026-12-08-waianae-coast-comprehensive-health-cente",
-   "title": "Cyber incident blocks new prescriptions at Waianae Coast Comprehensive Health Center in Hawaii",
-   "target": "Waianae Coast Comprehensive Health Center",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796688000000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "dysruptionhub.com",
-   "url": "https://dysruptionhub.com/waianae-health-center-cyber-incident/",
-   "added": 1796825529739,
    "auto": true
   }
  ]
