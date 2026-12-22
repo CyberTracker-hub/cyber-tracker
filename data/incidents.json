@@ -1,6 +1,42 @@
 {
- "lastRun": 1797963695612,
+ "lastRun": 1797981731386,
  "incidents": [
+  {
+   "id": "2026-12-22-hackers-breach-microsoft-cloud-p-084bd",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "target": "",
+   "type": "breach",
+   "status": "confirmed",
+   "country": "Australia",
+   "place": "",
+   "lat": -25.3,
+   "lon": 133.8,
+   "ts": 1797974712000,
+   "summary": "Reported by BleepingComputer. Open the report for details.",
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "added": 1797981731386,
+   "auto": true,
+   "timeKnown": true
+  },
+  {
+   "id": "2026-12-22-yazio-data-breach-impacts-26-5-m-464d8",
+   "title": "Yazio Data Breach Impacts 26.5 Million Users",
+   "target": "",
+   "type": "breach",
+   "status": "confirmed",
+   "country": "Germany",
+   "place": "",
+   "lat": 51.1,
+   "lon": 10.4,
+   "ts": 1797971631000,
+   "summary": "Reported by Security Affairs. Open the report for details.",
+   "source": "Security Affairs",
+   "url": "https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
+   "added": 1797981731386,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-22-usps-confirms-cyberattack-after-4f935",
    "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
@@ -12499,41 +12535,6 @@
    "added": 1796878166156,
    "auto": true,
    "timeKnown": true
-  },
-  {
-   "id": "2026-12-10-trillium-pc",
-   "title": "Genesis lists Trillium PC",
-   "target": "Trillium PC",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1796861177652,
-   "summary": "Listed by Genesis on its leak site (sector: Technology). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/VHJpbGxpdW0gUENAZ2VuZXNpcw==",
-   "added": 1796878166156,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-10-simpliciti",
-   "title": "Cyberattaque de Simpliciti : les plateformes de transports à l’arrêt en France",
-   "target": "Simpliciti",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "France",
-   "place": "",
-   "lat": 46.6,
-   "lon": 2.3,
-   "ts": 1796860800000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "cyberattaque.org",
-   "url": "https://www.cyberattaque.org/simpliciti-les-plateformes-de-reservation-de-transports-a-larret-en-france-apres-une-cyberattaque/",
-   "added": 1796980596873,
-   "auto": true
   }
  ]
 }
