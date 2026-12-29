@@ -1,6 +1,24 @@
 {
- "lastRun": 1798504796513,
+ "lastRun": 1798530243512,
  "incidents": [
+  {
+   "id": "2026-12-29-automation-overtakes-humans-in-r-c05b0",
+   "title": "Automation overtakes humans in responding to high-impact security incidents",
+   "target": "",
+   "type": "intrusion",
+   "status": "confirmed",
+   "country": "United States",
+   "place": "",
+   "lat": 39.5,
+   "lon": -98.4,
+   "ts": 1798522217000,
+   "summary": "Reported by Help Net Security. Open the report for details.",
+   "source": "Help Net Security",
+   "url": "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/",
+   "added": 1798530243512,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-28-japan-suspends-some-online-servi-d98d1",
    "title": "Japan suspends some online services after My Number Portal breach",
@@ -12540,24 +12558,6 @@
    "source": "The Record",
    "url": "https://therecord.media/poland-airline-cyberattack-europe",
    "added": 1797257887591,
-   "auto": true,
-   "timeKnown": true
-  },
-  {
-   "id": "2026-12-14-alameda-county-community-food-bank",
-   "title": "Shiba lists Alameda County Community Food Bank",
-   "target": "Alameda County Community Food Bank",
-   "type": "ransomware",
-   "status": "claimed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1797248413839,
-   "summary": "Listed by Shiba on its leak site (sector: Agriculture and Food Production). Not confirmed by the organisation.",
-   "source": "Ransomware.live",
-   "url": "https://www.ransomware.live/id/QWxhbWVkYSBDb3VudHkgQ29tbXVuaXR5IEZvb2QgQmFua0BTaGliYQ==",
-   "added": 1797264402914,
    "auto": true,
    "timeKnown": true
   }
