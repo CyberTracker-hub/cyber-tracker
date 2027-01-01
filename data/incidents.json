@@ -1,6 +1,24 @@
 {
- "lastRun": 1798743485875,
+ "lastRun": 1798762607698,
  "incidents": [
+  {
+   "id": "2026-12-31-medsimple-com",
+   "title": "Kodot lists medsimple.com",
+   "target": "medsimple.com",
+   "type": "ransomware",
+   "status": "claimed",
+   "country": "Brazil",
+   "place": "",
+   "lat": -14.2,
+   "lon": -51.9,
+   "ts": 1798736021490,
+   "summary": "Listed by Kodot on its leak site (sector: Education). Not confirmed by the organisation.",
+   "source": "Ransomware.live",
+   "url": "https://www.ransomware.live/id/bWVkc2ltcGxlLmNvbUBLb2RvdA==",
+   "added": 1798762607698,
+   "auto": true,
+   "timeKnown": true
+  },
   {
    "id": "2026-12-31-italian-luxury-brand-brunello-cu-d5f6f",
    "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
@@ -12550,23 +12568,6 @@
    "summary": "Reported in the press as a cyberattack. Open the report for details.",
    "source": "watson.ch",
    "url": "https://www.watson.ch/digital/analyse/877245601-gefaehrliche-phishing-welle-betrifft-schweizer-gastrobetriebe-und-kunden",
-   "added": 1797618435663,
-   "auto": true
-  },
-  {
-   "id": "2026-12-16-moraine",
-   "title": "Moraine investigating cybersecurity incident",
-   "target": "Moraine",
-   "type": "intrusion",
-   "status": "confirmed",
-   "country": "United States",
-   "place": "",
-   "lat": 39.5,
-   "lon": -98.4,
-   "ts": 1797379200000,
-   "summary": "Reported in the press as a cyberattack. Open the report for details.",
-   "source": "dayton247now.com",
-   "url": "https://dayton247now.com/news/local/moraine-investigating-cybersecurity-incident",
    "added": 1797618435663,
    "auto": true
   }
